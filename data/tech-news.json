@@ -1,5 +1,13 @@
 [
   {
+    "title": "On the Thélyson Orélien ‘scandal’ and the use of AI for writing",
+    "url": "https://www.r-bloggers.com/2026/11/on-the-thelyson-orelien-scandal-and-the-use-of-ai-for-writing/",
+    "description": "Since the Thélyson Orélien 'scandal', I've been thinking about whether a classifier can actually detect a writing style. No, I'm not a Natural Languag",
+    "date": "2026-11-28",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "When will that elevator arrive?  Elevator dispatching",
     "url": "https://www.r-bloggers.com/2026/11/when-will-that-elevator-arrive-elevator-dispatching/",
     "description": "I was recently at a high-rise building with 23 floors and 6 elevators.  There always seemed to be a long wait for an elevator.  This made me think:  t",
@@ -107,14 +115,6 @@
     "title": "Contours on a map",
     "url": "https://flowingdata.com/2026/11/23/contours-on-a-map/",
     "description": "Contours by Axis Maps lets you easily draw and customize contour lines on&#8230;Tags: cartography, contour map",
-    "date": "2026-11-23",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Splitting Large Queries to Brazil’s Official Statistics API with ibger",
-    "url": "https://www.r-bloggers.com/2026/11/splitting-large-queries-to-brazils-official-statistics-api-with-ibger/",
-    "description": "The Brazilian Institute of Geography and Statistics (IBGE)\nproduces Brazil’s official statistics: the demographic census, the IPCA\ninflation index1, m",
     "date": "2026-11-23",
     "cat": "技术",
     "lang": "en"
