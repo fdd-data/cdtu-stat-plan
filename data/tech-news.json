@@ -16,6 +16,14 @@
     "lang": "en"
   },
   {
+    "title": "LLM-driven optimisation modelling in R",
+    "url": "https://www.r-bloggers.com/2026/11/llm-driven-optimisation-modelling-in-r/",
+    "description": "When defining an optimisation problem, LLMs can be used as a translation layer. The solver is the calculator that does the actual work and makes no mi",
+    "date": "2026-11-27",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "mvgam 2.0 on CRAN: State-Space models built on brms",
     "url": "https://www.r-bloggers.com/2026/11/mvgam-2-0-on-cran-state-space-models-built-on-brms/",
     "description": "Welcoming mvgam 2.0 to CRAN\nVersion 2.0 of mvgam\nhas now been published on CRAN. When I\nannounced the first CRAN release, I finished with a list of fe",
@@ -107,14 +115,6 @@
     "title": "Maps styled as roughly drawn sketches",
     "url": "https://flowingdata.com/2026/11/23/maps-styled-as-roughly-drawn-sketches/",
     "description": "While we&#8217;re on unitasking map tools, roughMaps is a fun application by Alessio&#8230;Tags: Alessio Coci, mapping, sketch",
-    "date": "2026-11-23",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Contours on a map",
-    "url": "https://flowingdata.com/2026/11/23/contours-on-a-map/",
-    "description": "Contours by Axis Maps lets you easily draw and customize contour lines on&#8230;Tags: cartography, contour map",
     "date": "2026-11-23",
     "cat": "技术",
     "lang": "en"
