@@ -1,5 +1,13 @@
 [
   {
+    "title": "October 2026 Top 40 New CRAN Packages",
+    "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
+    "description": "Agriculture\nfieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the",
+    "date": "2026-11-29",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
     "url": "https://www.r-bloggers.com/2026/11/you-probably-dont-care-about-unix-file-mode-octmode-bitwise-comparison-but-lets-talk-about-it-anyway/",
     "description": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check_permissions.\n## Phase A.  Di",
@@ -107,14 +115,6 @@
     "title": "Monetizing MAHA",
     "url": "https://flowingdata.com/2026/11/24/monetizing-maha/",
     "description": "For the Washington Post, Lauren Weber, Drew Harwell, and Jeremy B. Merrill examine&#8230;Tags: MAHA, money, Washington Post",
-    "date": "2026-11-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Is the Glass Half Filled or Almost Empty?",
-    "url": "https://www.r-bloggers.com/2026/11/is-the-glass-half-filled-or-almost-empty/",
-    "description": "Today I saw a fascinating dataviz (mis)interpretation case that featured a plot from a recent Stripe data analysis that claims that agentic commerce i",
     "date": "2026-11-24",
     "cat": "技术",
     "lang": "en"
