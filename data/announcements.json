@@ -1,5 +1,21 @@
 [
   {
+    "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+    "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+    "description": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ag",
+    "date": "2026-11-30",
+    "cat": "实习",
+    "lang": "en"
+  },
+  {
+    "title": "5 Useful Python Scripts for Building Your First AI Agent",
+    "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+    "description": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+    "date": "2026-11-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
     "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
     "description": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
@@ -59,22 +75,6 @@
     "title": "How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio",
     "url": "https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio",
     "description": "American open-source AI is making a comeback, and this powerful local LLM is proving that fast inference, AI coding agents, and impressive results don",
-    "date": "2026-11-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "From Messy to Clean: Taming Real-World CSV Files with pandas read_csv()",
-    "url": "https://www.kdnuggets.com/from-messy-to-clean-taming-real-world-csv-files-with-pandas-read_csv",
-    "description": "The process of building a bulletproof Python loader based on Pandas' read_csv() function to turn messy data into pristine data.",
-    "date": "2026-11-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "7 Most Downloaded AI Models on Hugging Face",
-    "url": "https://www.kdnuggets.com/7-most-downloaded-ai-models-on-hugging-face",
-    "description": "The most downloaded AI models on Hugging Face aren't the ones you'd expect. Discover why smaller, older, and specialized models dominate the rankings.",
     "date": "2026-11-24",
     "cat": "技术",
     "lang": "en"

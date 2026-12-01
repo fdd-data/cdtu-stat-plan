@@ -1,5 +1,37 @@
 [
   {
+    "title": "Automatically make your site look vibe-coded",
+    "url": "https://flowingdata.com/2026/11/30/slope-vibe/",
+    "description": "In case you feel like your site is too plain these days, Slopstrap&#8230;Tags: JavaScript, Mike Lacher, slop",
+    "date": "2026-11-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Content and creation",
+    "url": "https://flowingdata.com/2026/11/30/content-and-creation/",
+    "description": "Maddy Miller is not convinced that AI will kill media as art:\nThe&#8230;Tags: creativity, human, Maddy Miller",
+    "date": "2026-11-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "From Marginal Tail Risk to Forward Regime Signals: Modeling BTC-ETH Co-Crash Dynamics with Torch",
+    "url": "https://www.r-bloggers.com/2026/11/from-marginal-tail-risk-to-forward-regime-signals-modeling-btc-eth-co-crash-dynamics-with-torch/",
+    "description": "In quantitative cryptocurrency risk management, measuring single-asset downside volatility is rarely enough. During market stress, Bitcoin (BTC) and E",
+    "date": "2026-11-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Learning & Exploring Survival Analysis Part 2: Competing Risk Model – A Note To Myself",
+    "url": "https://www.r-bloggers.com/2026/11/learning-exploring-survival-analysis-part-2-competing-risk-model-a-note-to-myself/",
+    "description": "Part 2 of my survival notes. What happens when patients passed away before the event we want to measure? Let’s sprinkle a little bit of competing risk",
+    "date": "2026-11-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "October 2026 Top 40 New CRAN Packages",
     "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
     "description": "Agriculture\nfieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the",
@@ -13,6 +45,14 @@
     "description": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check_permissions.\n## Phase A.  Di",
     "date": "2026-11-29",
     "cat": "讲座",
+    "lang": "en"
+  },
+  {
+    "title": "rbin 0.3.0",
+    "url": "https://www.r-bloggers.com/2026/11/rbin-0-3-0/",
+    "description": "rbin 0.3.0\nrbin bins predictors for scorecards and reports the weight of evidence and information value of every bin.\nIt works on numeric and categori",
+    "date": "2026-11-28",
+    "cat": "技术",
     "lang": "en"
   },
   {
@@ -76,46 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/11/vistributions-0-2-2/",
     "description": "vistributions 0.2.2\nvistributions draws the probability and percentile questions you ask of the normal, t, chi-square, F and binomial distributions, w",
     "date": "2026-11-26",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "rOpenSci News Digest, November 2026",
-    "url": "https://www.r-bloggers.com/2026/11/ropensci-news-digest-november-2026/",
-    "description": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpe",
-    "date": "2026-11-26",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Learning brain",
-    "url": "https://flowingdata.com/2026/11/25/learning-brain/",
-    "description": "Continuing their series on how our brains find the right paths, Aatish Bhatia&#8230;Tags: Aatish Bhatia, Arkarup Banerjee, brain, learning",
-    "date": "2026-11-25",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Survivor Stats DB: the companion site to {survivoR}",
-    "url": "https://www.r-bloggers.com/2026/11/survivor-stats-db-the-companion-site-to-survivor/",
-    "description": "The {survivoR} package has been the go-to home for Survivor data in R. It has 5 versions, 76 seasons, 1,198 […]\nThe post Survivor Stats DB: the compan",
-    "date": "2026-11-25",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Permutation tests in R: let your data build its own null distribution",
-    "url": "https://www.r-bloggers.com/2026/11/permutation-tests-in-r-let-your-data-build-its-own-null-distribution/",
-    "description": "Introduction\nExample 1: two independent groups (PlantGrowth)\nA small simulation study\nThe difference in medians\nExample 2: paired data (sleep)\nWhen to",
-    "date": "2026-11-25",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Monetizing MAHA",
-    "url": "https://flowingdata.com/2026/11/24/monetizing-maha/",
-    "description": "For the Washington Post, Lauren Weber, Drew Harwell, and Jeremy B. Merrill examine&#8230;Tags: MAHA, money, Washington Post",
-    "date": "2026-11-24",
     "cat": "技术",
     "lang": "en"
   }
