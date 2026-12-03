@@ -1,18 +1,26 @@
 [
   {
+    "title": "Warren Buffett life told through Wall Street Journal headlines",
+    "url": "https://flowingdata.com/2026/12/02/warren-buffett-life-wsj/",
+    "description": "With the passing of Warren Buffett, the Wall Street Journal sifted through their&#8230;Tags: timeline, Wall Street Journal, Warren Buffett",
+    "date": "2026-12-02",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Heat index indicates if NBA basketball games are worth watching",
+    "url": "https://flowingdata.com/2026/12/02/see-if-nba-basketball-games-are-worth-watching-via-heat-index/",
+    "description": "Basketball games without competition are not very fun to watch, so Tyler Fisher&#8230;Tags: basketball, heat, Tyler Fisher",
+    "date": "2026-12-02",
+    "cat": "竞赛",
+    "lang": "en"
+  },
+  {
     "title": "Data centers seen from above",
     "url": "https://flowingdata.com/2026/12/01/data-centers-seen-from-above/",
     "description": "From C.J. Robinson for NYT&#8217;s the Upshot, data centers get the &#8220;seen from&#8230;Tags: C.J. Robinson, data center, satellite imagery, Upshot",
     "date": "2026-12-01",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "A personal request for support as I finish my PhD",
-    "url": "https://www.r-bloggers.com/2026/11/a-personal-request-for-support-as-i-finish-my-phd/",
-    "description": "A personal update and a request for short-term support from the users of my open-source work.\nContinue reading: A personal request for support as I fi",
-    "date": "2026-12-01",
-    "cat": "考研",
     "lang": "en"
   },
   {
@@ -32,90 +40,42 @@
     "lang": "en"
   },
   {
-    "title": "From Marginal Tail Risk to Forward Regime Signals: Modeling BTC-ETH Co-Crash Dynamics with Torch",
-    "url": "https://www.r-bloggers.com/2026/11/from-marginal-tail-risk-to-forward-regime-signals-modeling-btc-eth-co-crash-dynamics-with-torch/",
-    "description": "In quantitative cryptocurrency risk management, measuring single-asset downside volatility is rarely enough. During market stress, Bitcoin (BTC) and E",
-    "date": "2026-11-30",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Testing the paper2agent tool",
-    "url": "https://www.r-bloggers.com/2026/11/testing-the-paper2agent-tool/",
-    "description": "I was curious but skeptical when I saw this new paper2agent tool got published in Nature.\nThe tool promises to do what it says - turn a peer reviewed ",
-    "date": "2026-11-30",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Learning & Exploring Survival Analysis Part 2: Competing Risk Model – A Note To Myself",
-    "url": "https://www.r-bloggers.com/2026/11/learning-exploring-survival-analysis-part-2-competing-risk-model-a-note-to-myself/",
-    "description": "Part 2 of my survival notes. What happens when patients passed away before the event we want to measure? Let’s sprinkle a little bit of competing risk",
-    "date": "2026-11-30",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "October 2026 Top 40 New CRAN Packages",
-    "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
-    "description": "Agriculture\nfieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the",
-    "date": "2026-11-29",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
-    "url": "https://www.r-bloggers.com/2026/11/you-probably-dont-care-about-unix-file-mode-octmode-bitwise-comparison-but-lets-talk-about-it-anyway/",
-    "description": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check_permissions.\n## Phase A.  Di",
-    "date": "2026-11-29",
-    "cat": "讲座",
-    "lang": "en"
-  },
-  {
-    "title": "rbin 0.3.0",
-    "url": "https://www.r-bloggers.com/2026/11/rbin-0-3-0/",
-    "description": "rbin 0.3.0\nrbin bins predictors for scorecards and reports the weight of evidence and information value of every bin.\nIt works on numeric and categori",
-    "date": "2026-11-28",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "On the Thélyson Orélien ‘scandal’ and the use of AI for writing",
-    "url": "https://www.r-bloggers.com/2026/11/on-the-thelyson-orelien-scandal-and-the-use-of-ai-for-writing/",
-    "description": "Since the Thélyson Orélien 'scandal', I've been thinking about whether a classifier can actually detect a writing style. No, I'm not a Natural Languag",
-    "date": "2026-11-28",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "When will that elevator arrive?  Elevator dispatching",
-    "url": "https://www.r-bloggers.com/2026/11/when-will-that-elevator-arrive-elevator-dispatching/",
-    "description": "I was recently at a high-rise building with 23 floors and 6 elevators.  There always seemed to be a long wait for an elevator.  This made me think:  t",
-    "date": "2026-11-27",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "LLM-driven optimisation modelling in R",
-    "url": "https://www.r-bloggers.com/2026/11/llm-driven-optimisation-modelling-in-r/",
-    "description": "When defining an optimisation problem, LLMs can be used as a translation layer. The solver is the calculator that does the actual work and makes no mi",
-    "date": "2026-11-27",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "mvgam 2.0 on CRAN: State-Space models built on brms",
-    "url": "https://www.r-bloggers.com/2026/11/mvgam-2-0-on-cran-state-space-models-built-on-brms/",
-    "description": "Welcoming mvgam 2.0 to CRAN\nVersion 2.0 of mvgam\nhas now been published on CRAN. When I\nannounced the first CRAN release, I finished with a list of fe",
-    "date": "2026-11-27",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
     "title": "Happy Thanksgiving",
     "url": "https://flowingdata.com/2026/11/26/happy-thanksgiving-2026/",
     "description": "It&#8217;s Thanksgiving here in the United States, so I&#8217;m off for the rest&#8230;",
     "date": "2026-11-26",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Learning brain",
+    "url": "https://flowingdata.com/2026/11/25/learning-brain/",
+    "description": "Continuing their series on how our brains find the right paths, Aatish Bhatia&#8230;Tags: Aatish Bhatia, Arkarup Banerjee, brain, learning",
+    "date": "2026-11-25",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Monetizing MAHA",
+    "url": "https://flowingdata.com/2026/11/24/monetizing-maha/",
+    "description": "For the Washington Post, Lauren Weber, Drew Harwell, and Jeremy B. Merrill examine&#8230;Tags: MAHA, money, Washington Post",
+    "date": "2026-11-24",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Maps styled as roughly drawn sketches",
+    "url": "https://flowingdata.com/2026/11/23/maps-styled-as-roughly-drawn-sketches/",
+    "description": "While we&#8217;re on unitasking map tools, roughMaps is a fun application by Alessio&#8230;Tags: Alessio Coci, mapping, sketch",
+    "date": "2026-11-23",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Contours on a map",
+    "url": "https://flowingdata.com/2026/11/23/contours-on-a-map/",
+    "description": "Contours by Axis Maps lets you easily draw and customize contour lines on&#8230;Tags: cartography, contour map",
+    "date": "2026-11-23",
     "cat": "技术",
     "lang": "en"
   }

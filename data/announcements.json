@@ -1,5 +1,21 @@
 [
   {
+    "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+    "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+    "description": "A practical, distribution-free way to make any model report its own uncertainty.",
+    "date": "2026-12-02",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
+    "title": "10 GitHub Repositories to Master SQL for Data Science",
+    "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+    "description": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, qu",
+    "date": "2026-12-02",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
     "title": "Frameworks That Will Define Agentic AI Development in 2027",
     "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
     "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
@@ -61,22 +77,6 @@
     "description": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decis",
     "date": "2026-11-27",
     "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
-    "url": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
-    "description": "The skills that keep you irreplaceable when AI handles the boilerplate.",
-    "date": "2026-11-26",
-    "cat": "实习",
-    "lang": "en"
-  },
-  {
-    "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
-    "url": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots",
-    "description": "Explore top open-source alternatives to OpenAI Dots for building always-on AI agents with persistent memory, task automation, custom skills, and local",
-    "date": "2026-11-26",
-    "cat": "技术",
     "lang": "en"
   },
   {
