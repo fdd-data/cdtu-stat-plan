@@ -1,5 +1,61 @@
 [
   {
+    "title": "Millionaire households are all around",
+    "url": "https://flowingdata.com/projects/2026/millionaire-household/millionaires-nominal.min.html",
+    "description": "Data from the most recent Survey of Consumer Finances suggests that millionaire households are more common than ever.Tags: finance, millionaire",
+    "date": "2026-12-04",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Data journalist and illustrator Mona Chalabi named Public Artist in Residence for NYC",
+    "url": "https://flowingdata.com/2026/12/03/chalabi-artist-nyc/",
+    "description": "For Fast Company, Grace Snelling reports on Mona Chalabi&#8217;s new role in the&#8230;Tags: artist, Fast Company, government, Mona Chalabi, New York",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Starter kit for civic data projects",
+    "url": "https://flowingdata.com/2026/12/03/starter-kit-for-civic-data-projects/",
+    "description": "An upside of easy-to-access LLMs is that people with varying skills can make&#8230;Tags: civic, prompts, Wesley Grubbs",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "✚ How to de-slopify charts",
+    "url": "https://flowingdata.com/2026/12/03/process-416-de-slop/",
+    "description": "This week we remain dissatisfied with messy charts, no matter how easy they are to produce.Tags: defaults, slop",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Threshold Effects in Restaurant Inspections",
+    "url": "https://www.r-bloggers.com/2026/12/threshold-effects-in-restaurant-inspections/",
+    "description": "Restaurants in New York City get inspected by the Department of Health and Mental Hygiene (DOHMH) at least once a year. An inspection checks for and c",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages",
+    "url": "https://www.r-bloggers.com/2026/12/from-newcomer-to-steward-julia-silge-on-building-and-maintaining-r-packages/",
+    "description": "Julia has been part of the rOpenSci community since the 2016 unconference, where the tidytext package started! (You can read more about that story in ",
+    "date": "2026-12-03",
+    "cat": "讲座",
+    "lang": "en"
+  },
+  {
+    "title": "Dice 99%, still a centimetre off: scrotal circumference from 3D images",
+    "url": "https://www.r-bloggers.com/2026/12/dice-99-still-a-centimetre-off-scrotal-circumference-from-3d-images/",
+    "description": "In 2022 I was one of four authors of a paper on measuring the scrotal circumference of young bulls without touching them (Bremer, Maj, Nordbø and Komm",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Warren Buffett life told through Wall Street Journal headlines",
     "url": "https://flowingdata.com/2026/12/02/warren-buffett-life-wsj/",
     "description": "With the passing of Warren Buffett, the Wall Street Journal sifted through their&#8230;Tags: timeline, Wall Street Journal, Warren Buffett",
@@ -16,6 +72,38 @@
     "lang": "en"
   },
   {
+    "title": "Bio7 4.0 Released",
+    "url": "https://www.r-bloggers.com/2026/12/bio7-4-0-released/",
+    "description": "02.12.2026 Bio7 4.0 is available. Bio7 is a free and open-source integrated development environment for scientific modeling, scientific image analysis",
+    "date": "2026-12-02",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "L’Ontologie à l’ère de l’IA Agentique.",
+    "url": "https://www.r-bloggers.com/2026/12/lontologie-a-lere-de-lia-agentique/",
+    "description": "À l'ère agentique, une ontologie ne sert plus seulement à comprendre l'entreprise : elle cadre ce qu'un agent a le droit de faire.\n\n\nContinue reading:",
+    "date": "2026-12-02",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
+    "title": "Bioconductor Africa community and the 2026 seminar series",
+    "url": "https://www.r-bloggers.com/2026/12/bioconductor-africa-community-and-the-2026-seminar-series/",
+    "description": "In April 2026, Bioconductor Africa launched a seminar series, building on the in-person workshops held in 2025 in Nairobi, Kenya, Addis Ababa, Ethiopi",
+    "date": "2026-12-02",
+    "cat": "讲座",
+    "lang": "en"
+  },
+  {
+    "title": "Simpler a new minimal GUI for R",
+    "url": "https://www.r-bloggers.com/2026/12/simpler-a-new-minimal-gui-for-r/",
+    "description": "One student called it 'a big scientific calculator'\n\n\nContinue reading: Simpler a new minimal GUI for R",
+    "date": "2026-12-02",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Data centers seen from above",
     "url": "https://flowingdata.com/2026/12/01/data-centers-seen-from-above/",
     "description": "From C.J. Robinson for NYT&#8217;s the Upshot, data centers get the &#8220;seen from&#8230;Tags: C.J. Robinson, data center, satellite imagery, Upshot",
@@ -24,59 +112,11 @@
     "lang": "en"
   },
   {
-    "title": "Automatically make your site look vibe-coded",
-    "url": "https://flowingdata.com/2026/11/30/slope-vibe/",
-    "description": "In case you feel like your site is too plain these days, Slopstrap&#8230;Tags: JavaScript, Mike Lacher, slop",
-    "date": "2026-11-30",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Content and creation",
-    "url": "https://flowingdata.com/2026/11/30/content-and-creation/",
-    "description": "Maddy Miller is not convinced that AI will kill media as art:\nThe&#8230;Tags: creativity, human, Maddy Miller",
-    "date": "2026-11-30",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Happy Thanksgiving",
-    "url": "https://flowingdata.com/2026/11/26/happy-thanksgiving-2026/",
-    "description": "It&#8217;s Thanksgiving here in the United States, so I&#8217;m off for the rest&#8230;",
-    "date": "2026-11-26",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Learning brain",
-    "url": "https://flowingdata.com/2026/11/25/learning-brain/",
-    "description": "Continuing their series on how our brains find the right paths, Aatish Bhatia&#8230;Tags: Aatish Bhatia, Arkarup Banerjee, brain, learning",
-    "date": "2026-11-25",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Monetizing MAHA",
-    "url": "https://flowingdata.com/2026/11/24/monetizing-maha/",
-    "description": "For the Washington Post, Lauren Weber, Drew Harwell, and Jeremy B. Merrill examine&#8230;Tags: MAHA, money, Washington Post",
-    "date": "2026-11-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Maps styled as roughly drawn sketches",
-    "url": "https://flowingdata.com/2026/11/23/maps-styled-as-roughly-drawn-sketches/",
-    "description": "While we&#8217;re on unitasking map tools, roughMaps is a fun application by Alessio&#8230;Tags: Alessio Coci, mapping, sketch",
-    "date": "2026-11-23",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Contours on a map",
-    "url": "https://flowingdata.com/2026/11/23/contours-on-a-map/",
-    "description": "Contours by Axis Maps lets you easily draw and customize contour lines on&#8230;Tags: cartography, contour map",
-    "date": "2026-11-23",
-    "cat": "技术",
+    "title": "A personal request for support as I finish my PhD",
+    "url": "https://www.r-bloggers.com/2026/11/a-personal-request-for-support-as-i-finish-my-phd/",
+    "description": "A personal update and a request for short-term support from the users of my open-source work.\nContinue reading: A personal request for support as I fi",
+    "date": "2026-12-01",
+    "cat": "考研",
     "lang": "en"
   }
 ]

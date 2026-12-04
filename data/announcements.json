@@ -1,5 +1,21 @@
 [
   {
+    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+    "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+    "description": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applicatio",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+    "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+    "description": "Your favorite coding agent can do so much more with these 10 tools.",
+    "date": "2026-12-03",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
     "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
     "description": "A practical, distribution-free way to make any model report its own uncertainty.",
@@ -61,22 +77,6 @@
     "description": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
     "date": "2026-11-30",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-    "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-    "description": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
-    "date": "2026-11-27",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "10 GitHub Repositories to Master AI Decision Models",
-    "url": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
-    "description": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decis",
-    "date": "2026-11-27",
-    "cat": "考研",
     "lang": "en"
   },
   {
