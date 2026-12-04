@@ -1,5 +1,21 @@
 [
   {
+    "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+    "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+    "description": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models",
+    "date": "2026-12-04",
+    "cat": "竞赛",
+    "lang": "en"
+  },
+  {
+    "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+    "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+    "description": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, ",
+    "date": "2026-12-04",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
     "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
     "description": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applicatio",
@@ -60,22 +76,6 @@
     "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
     "description": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production ",
     "date": "2026-12-01",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
-    "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
-    "description": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ag",
-    "date": "2026-11-30",
-    "cat": "实习",
-    "lang": "en"
-  },
-  {
-    "title": "5 Useful Python Scripts for Building Your First AI Agent",
-    "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
-    "description": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
-    "date": "2026-11-30",
     "cat": "技术",
     "lang": "en"
   },
