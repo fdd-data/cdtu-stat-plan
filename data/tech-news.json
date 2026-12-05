@@ -1,5 +1,13 @@
 [
   {
+    "title": "statsinference: fitdistrplus-style univariate distribution fitting and selection",
+    "url": "https://www.r-bloggers.com/2026/12/statsinference-fitdistrplus-style-univariate-distribution-fitting-and-selection/",
+    "description": "A small Python package to fit and select parametric distributions for a sample.\n\n\nContinue reading: statsinference: fitdistrplus-style univariate dist",
+    "date": "2026-12-05",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Millionaire households are all around",
     "url": "https://flowingdata.com/projects/2026/millionaire-household/millionaires-nominal.min.html",
     "description": "Data from the most recent Survey of Consumer Finances suggests that millionaire households are more common than ever.Tags: finance, millionaire",
@@ -109,14 +117,6 @@
     "description": "In April 2026, Bioconductor Africa launched a seminar series, building on the in-person workshops held in 2025 in Nairobi, Kenya, Addis Ababa, Ethiopi",
     "date": "2026-12-02",
     "cat": "讲座",
-    "lang": "en"
-  },
-  {
-    "title": "Simpler a new minimal GUI for R",
-    "url": "https://www.r-bloggers.com/2026/12/simpler-a-new-minimal-gui-for-r/",
-    "description": "One student called it 'a big scientific calculator'\n\n\nContinue reading: Simpler a new minimal GUI for R",
-    "date": "2026-12-02",
-    "cat": "书单",
     "lang": "en"
   }
 ]

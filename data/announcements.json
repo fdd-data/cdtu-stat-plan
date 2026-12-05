@@ -1,5 +1,13 @@
 [
   {
+    "title": "12 Python Libraries You Need to Try by Year End",
+    "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+    "description": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list cove",
+    "date": "2026-12-05",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
     "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
     "description": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models",
@@ -69,14 +77,6 @@
     "description": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons",
     "date": "2026-12-01",
     "cat": "讲座",
-    "lang": "en"
-  },
-  {
-    "title": "7 Best Rust Packages for Building AI Agents in 2026",
-    "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
-    "description": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production ",
-    "date": "2026-12-01",
-    "cat": "技术",
     "lang": "en"
   },
   {
