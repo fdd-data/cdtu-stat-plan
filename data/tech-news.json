@@ -1,5 +1,21 @@
 [
   {
+    "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
+    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
+    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
+    "date": "2026-12-06",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Maps in the Style of Passonneau and Wurman",
+    "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
+    "description": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geogr",
+    "date": "2026-12-06",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "A prediction-domain adaptive approach to spatial machine learning model evaluation",
     "url": "https://www.r-bloggers.com/2026/12/a-prediction-domain-adaptive-approach-to-spatial-machine-learning-model-evaluation/",
     "description": "Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at obse",
@@ -101,22 +117,6 @@
     "description": "Basketball games without competition are not very fun to watch, so Tyler Fisher&#8230;Tags: basketball, heat, Tyler Fisher",
     "date": "2026-12-02",
     "cat": "竞赛",
-    "lang": "en"
-  },
-  {
-    "title": "Bio7 4.0 Released",
-    "url": "https://www.r-bloggers.com/2026/12/bio7-4-0-released/",
-    "description": "02.12.2026 Bio7 4.0 is available. Bio7 is a free and open-source integrated development environment for scientific modeling, scientific image analysis",
-    "date": "2026-12-02",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "L’Ontologie à l’ère de l’IA Agentique.",
-    "url": "https://www.r-bloggers.com/2026/12/lontologie-a-lere-de-lia-agentique/",
-    "description": "À l'ère agentique, une ontologie ne sert plus seulement à comprendre l'entreprise : elle cadre ce qu'un agent a le droit de faire.\n\n\nContinue reading:",
-    "date": "2026-12-02",
-    "cat": "书单",
     "lang": "en"
   }
 ]
