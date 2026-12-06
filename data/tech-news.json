@@ -1,5 +1,13 @@
 [
   {
+    "title": "A prediction-domain adaptive approach to spatial machine learning model evaluation",
+    "url": "https://www.r-bloggers.com/2026/12/a-prediction-domain-adaptive-approach-to-spatial-machine-learning-model-evaluation/",
+    "description": "Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at obse",
+    "date": "2026-12-06",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "statsinference: fitdistrplus-style univariate distribution fitting and selection",
     "url": "https://www.r-bloggers.com/2026/12/statsinference-fitdistrplus-style-univariate-distribution-fitting-and-selection/",
     "description": "A small Python package to fit and select parametric distributions for a sample.\n\n\nContinue reading: statsinference: fitdistrplus-style univariate dist",
@@ -109,14 +117,6 @@
     "description": "À l'ère agentique, une ontologie ne sert plus seulement à comprendre l'entreprise : elle cadre ce qu'un agent a le droit de faire.\n\n\nContinue reading:",
     "date": "2026-12-02",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Bioconductor Africa community and the 2026 seminar series",
-    "url": "https://www.r-bloggers.com/2026/12/bioconductor-africa-community-and-the-2026-seminar-series/",
-    "description": "In April 2026, Bioconductor Africa launched a seminar series, building on the in-person workshops held in 2025 in Nairobi, Kenya, Addis Ababa, Ethiopi",
-    "date": "2026-12-02",
-    "cat": "讲座",
     "lang": "en"
   }
 ]
