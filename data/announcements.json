@@ -1,5 +1,21 @@
 [
   {
+    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+    "description": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors o",
+    "date": "2026-12-07",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+    "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
+    "description": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a",
+    "date": "2026-12-07",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "12 Python Libraries You Need to Try by Year End",
     "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
     "description": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list cove",
@@ -61,22 +77,6 @@
     "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
     "date": "2026-12-01",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-    "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-    "description": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
-    "date": "2026-12-01",
-    "cat": "讲座",
-    "lang": "en"
-  },
-  {
-    "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-    "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-    "description": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons",
-    "date": "2026-12-01",
-    "cat": "讲座",
     "lang": "en"
   },
   {
