@@ -1,5 +1,29 @@
 [
   {
+    "title": "Whale migration patterns mapped",
+    "url": "https://flowingdata.com/2026/12/08/whale-migration-patterns-mapped/",
+    "description": "Protecting Blue Corridors treats ocean habitats as interconnected networks to highlight threatened areas&#8230;Tags: migration, ocean, whale",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Algorithmic Bias and Fairness",
+    "url": "https://www.r-bloggers.com/2026/12/algorithmic-bias-and-fairness/",
+    "description": "After an election, our model predicting voter preference performed poorly. My partner and I reviewed the code and found no errors. Only then did she a",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Can LLMs write poetry?",
+    "url": "https://www.r-bloggers.com/2026/12/can-llms-write-poetry/",
+    "description": "Random things about linguistics\nLike a lot of people in the tech industry right now, I’ve been exploring and learning a lot about LLMs for the past fe",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Kurzgesagt calls out generated rip-offs",
     "url": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
     "description": "Kurzgesagt has been making informative, illustrated videos for the past decade-plus. The current&#8230;Tags: ethics, Kurzgesagt, plagiarism",
@@ -13,6 +37,14 @@
     "description": "After working up a method to produce maps in the style of Passonneau and Wurman’s Urban Atlas, naturally I wanted to noodle around with that pipeline ",
     "date": "2026-12-07",
     "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "AIPW -> DML -> calibrated DML: My Scratchpad -> Messy Notes",
+    "url": "https://www.r-bloggers.com/2026/12/aipw-dml-calibrated-dml-my-scratchpad-messy-notes/",
+    "description": "Learning DML led us right back to AIPW. So we built it by hand, swapped in xgboost with cross-fitting, then tried calibrated DML with isotonic regress",
+    "date": "2026-12-07",
+    "cat": "考研",
     "lang": "en"
   },
   {
@@ -85,38 +117,6 @@
     "description": "This week we remain dissatisfied with messy charts, no matter how easy they are to produce.Tags: defaults, slop",
     "date": "2026-12-03",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Claudy crans mcsm’hood",
-    "url": "https://www.r-bloggers.com/2026/12/claudy-crans-mcsmhood/",
-    "description": "Our R package mcsm (containing functions and example for the book Introducing Monte Carlo Methods with R I wrote with George Casella in 2009) was arch",
-    "date": "2026-12-03",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Never trust a map",
-    "url": "https://www.r-bloggers.com/2026/12/never-trust-a-map/",
-    "description": "Some maps lie more than others. Fortunately, we have a lie detector: Tissot's indicatrices.\n\n\nContinue reading: Never trust a map",
-    "date": "2026-12-03",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Threshold Effects in Restaurant Inspections",
-    "url": "https://www.r-bloggers.com/2026/12/threshold-effects-in-restaurant-inspections/",
-    "description": "Restaurants in New York City get inspected by the Department of Health and Mental Hygiene (DOHMH) at least once a year. An inspection checks for and c",
-    "date": "2026-12-03",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages",
-    "url": "https://www.r-bloggers.com/2026/12/from-newcomer-to-steward-julia-silge-on-building-and-maintaining-r-packages/",
-    "description": "Julia has been part of the rOpenSci community since the 2016 unconference, where the tidytext package started! (You can read more about that story in ",
-    "date": "2026-12-03",
-    "cat": "讲座",
     "lang": "en"
   }
 ]

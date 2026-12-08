@@ -1,5 +1,21 @@
 [
   {
+    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "description": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and ",
+    "date": "2026-12-08",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
+    "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+    "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+    "description": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI pr",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
     "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
     "description": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors o",
@@ -61,22 +77,6 @@
     "description": "A practical, distribution-free way to make any model report its own uncertainty.",
     "date": "2026-12-02",
     "cat": "资源",
-    "lang": "en"
-  },
-  {
-    "title": "10 GitHub Repositories to Master SQL for Data Science",
-    "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-    "description": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, qu",
-    "date": "2026-12-02",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Frameworks That Will Define Agentic AI Development in 2027",
-    "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-    "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
-    "date": "2026-12-01",
-    "cat": "技术",
     "lang": "en"
   },
   {
