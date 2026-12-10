@@ -1,5 +1,21 @@
 [
   {
+    "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+    "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+    "description": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, compa",
+    "date": "2026-12-10",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "7 Real-Time AI Models for Natural Voice Conversations",
+    "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+    "description": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completi",
+    "date": "2026-12-10",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Running a Sandboxed Coding Agent: A Practical Guide",
     "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
     "description": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
@@ -61,22 +77,6 @@
     "description": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models",
     "date": "2026-12-04",
     "cat": "竞赛",
-    "lang": "en"
-  },
-  {
-    "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-    "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-    "description": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, ",
-    "date": "2026-12-04",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-    "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-    "description": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applicatio",
-    "date": "2026-12-03",
-    "cat": "技术",
     "lang": "en"
   },
   {

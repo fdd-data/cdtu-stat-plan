@@ -1,122 +1,122 @@
 [
   {
-    "title": "Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention",
-    "url": "https://arxiv.org/abs/2612.11848",
-    "description": "arXiv:2612.11848v1 Announce Type: new \nAbstract: Stochastic interventions provide a flexible framework for causal effect estimation when deterministic",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "✚ Picking fonts for data",
+    "url": "https://flowingdata.com/2026/12/10/process-417-fonts-data/",
+    "description": "This week we talk fonts for charts and data, which I feel too often fall to defaults when they could be so much more awesome.Tags: font",
+    "date": "2026-12-10",
+    "cat": "讲座",
     "lang": "en"
   },
   {
-    "title": "Uncertain about uncertainty? The use of propensity score weights in win ratio estimation",
-    "url": "https://arxiv.org/abs/2612.11875",
-    "description": "arXiv:2612.11875v1 Announce Type: new \nAbstract: Propensity-score weighting can be used to adjust win statistics for baseline covariate imbalance, but",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "History of renaming places",
+    "url": "https://flowingdata.com/2026/12/10/history-of-renaming-places/",
+    "description": "The renaming of geographic places is not as rare as you might think,&#8230;Tags: Beautiful Public Data, geography, Jon Keegan, names",
+    "date": "2026-12-10",
+    "cat": "技术",
     "lang": "en"
   },
   {
-    "title": "Certified Bounds for KL-Constrained Robust Optimal Transport via $\\epsilon$-Contamination Sets",
-    "url": "https://arxiv.org/abs/2612.11935",
-    "description": "arXiv:2612.11935v1 Announce Type: new \nAbstract: Optimal transport (OT) compares probability distributions while accounting for their underlying geome",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "Classification in rplatypus and pyplatypus: what is in the box",
+    "url": "https://www.r-bloggers.com/2026/12/classification-in-rplatypus-and-pyplatypus-what-is-in-the-box/",
+    "description": "The last post trained one classifier on 26,684 chest X-rays from the RSNA Pneumonia Detection Challenge: a plain convolutional network of 4.7 million ",
+    "date": "2026-12-10",
+    "cat": "竞赛",
     "lang": "en"
   },
   {
-    "title": "Library Design and Support Recovery in Sparse Symbolic Regression",
-    "url": "https://arxiv.org/abs/2612.11976",
-    "description": "arXiv:2612.11976v1 Announce Type: new \nAbstract: Symbolic regression is a well-developed type of machine learning that enables us to discover interpre",
+    "title": "Third Cohort of the rOpenSci Champions Program: Project Summary",
+    "url": "https://www.r-bloggers.com/2026/12/third-cohort-of-the-ropensci-champions-program-project-summary/",
+    "description": "Read it in: Español. Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.\nTo wrap up and celebrate this group’s achievements, ",
+    "date": "2026-12-10",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "First images from NASA’s Roman Space Telescope",
+    "url": "https://flowingdata.com/2026/12/09/first-images-from-nasas-roman-space-telescope/",
+    "description": "NASA released the first images from the Nancy Grace Roman Space Telescope. It&#8230;Tags: NASA, space, telescope",
     "date": "2026-12-09",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Whale migration patterns mapped",
+    "url": "https://flowingdata.com/2026/12/08/whale-migration-patterns-mapped/",
+    "description": "Protecting Blue Corridors treats ocean habitats as interconnected networks to highlight threatened areas&#8230;Tags: migration, ocean, whale",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Algorithmic Bias and Fairness",
+    "url": "https://www.r-bloggers.com/2026/12/algorithmic-bias-and-fairness/",
+    "description": "After an election, our model predicting voter preference performed poorly. My partner and I reviewed the code and found no errors. Only then did she a",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Can LLMs write poetry?",
+    "url": "https://www.r-bloggers.com/2026/12/can-llms-write-poetry/",
+    "description": "Random things about linguistics\nLike a lot of people in the tech industry right now, I’ve been exploring and learning a lot about LLMs for the past fe",
+    "date": "2026-12-08",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Kurzgesagt calls out generated rip-offs",
+    "url": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
+    "description": "Kurzgesagt has been making informative, illustrated videos for the past decade-plus. The current&#8230;Tags: ethics, Kurzgesagt, plagiarism",
+    "date": "2026-12-07",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Updating posterior sampling code for gratia 0.12.1",
+    "url": "https://www.r-bloggers.com/2026/12/updating-posterior-sampling-code-for-gratia-0-12-1/",
+    "description": "gratia 0.12.1 gives the posterior sampling functions a more consistent set of arguments. This post shows how to update scripts that use the old argume",
+    "date": "2026-12-07",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Some More Urban Atlas-Style Maps",
+    "url": "https://www.r-bloggers.com/2026/12/some-more-urban-atlas-style-maps/",
+    "description": "After working up a method to produce maps in the style of Passonneau and Wurman’s Urban Atlas, naturally I wanted to noodle around with that pipeline ",
+    "date": "2026-12-07",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "AIPW -> DML -> calibrated DML: My Scratchpad -> Messy Notes",
+    "url": "https://www.r-bloggers.com/2026/12/aipw-dml-calibrated-dml-my-scratchpad-messy-notes/",
+    "description": "Learning DML led us right back to AIPW. So we built it by hand, swapped in xgboost with cross-fitting, then tried calibrated DML with isotonic regress",
+    "date": "2026-12-07",
     "cat": "考研",
     "lang": "en"
   },
   {
-    "title": "Model based clustering of incomplete functional data",
-    "url": "https://arxiv.org/abs/2612.12014",
-    "description": "arXiv:2612.12014v1 Announce Type: new \nAbstract: Missing values occur in many real-world functional data. Here, we extend the funHDDC clustering metho",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "Pneumonia on a chest X-ray: what a good AUC hides, and what the model actually learnt",
+    "url": "https://www.r-bloggers.com/2026/12/pneumonia-on-a-chest-x-ray-what-a-good-auc-hides-and-what-the-model-actually-learnt/",
+    "description": "A pneumonia classifier with an AUC of 0.86 sounds useful. Put it where 3 in 100 patients are sick, and four of every five films it flags have no opaci",
+    "date": "2026-12-07",
+    "cat": "技术",
     "lang": "en"
   },
   {
-    "title": "High-dimensional Skew-Symmetric Laplace Approximations: sharper error bounds and a hyperbolic refinement",
-    "url": "https://arxiv.org/abs/2612.12017",
-    "description": "arXiv:2612.12017v1 Announce Type: new \nAbstract: The Laplace approximation is widely used when exact posterior inference is analytically intractable, ",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
+    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
+    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
+    "date": "2026-12-06",
+    "cat": "考研",
     "lang": "en"
   },
   {
-    "title": "MDCS and PNCC: Multidimensional Curvature Scaling and Principal Nested Constant Curvature Spaces",
-    "url": "https://arxiv.org/abs/2612.12030",
-    "description": "arXiv:2612.12030v1 Announce Type: new \nAbstract: Distance data are usually represented in a lower-dimensional space by classical multidimensional scal",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Why and When Does Random Reshuffling Beat SGD?",
-    "url": "https://arxiv.org/abs/2612.12053",
-    "description": "arXiv:2612.12053v1 Announce Type: new \nAbstract: Stochastic gradient descent (SGD) is one of the most fundamental algorithms in machine learning. In p",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Regularized Principal Component Analysis for Multivariate Two-way Hybrid Data",
-    "url": "https://arxiv.org/abs/2612.12075",
-    "description": "arXiv:2612.12075v1 Announce Type: new \nAbstract: Modern scientific studies collect multiple types of measurements on a common set of subjects. Some va",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "A Parametric Bootstrap Sequential Test for Vaccine Efficacy Under Heteroscedastic Null Transformations",
-    "url": "https://arxiv.org/abs/2612.12088",
-    "description": "arXiv:2612.12088v1 Announce Type: new \nAbstract: Group-sequential trials are the standard framework for evaluating vaccine efficacy, where classical W",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Turning Predictors into Generators via Constructed Feedback",
-    "url": "https://arxiv.org/abs/2612.12101",
-    "description": "arXiv:2612.12101v1 Announce Type: new \nAbstract: Can we turn predictors into generators? We study online generation from positive-only demonstrations ",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Severity, Tests, Confidence Intervals, and Power Intervals",
-    "url": "https://arxiv.org/abs/2612.12103",
-    "description": "arXiv:2612.12103v1 Announce Type: new \nAbstract: This article serves both as a primer on the severe testing framework of Deborah Mayo and as an extens",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "ClipVR-MGDA: Optimal Stochastic Algorithm for Generalized-Smooth Multi-Objective Optimization",
-    "url": "https://arxiv.org/abs/2612.12134",
-    "description": "arXiv:2612.12134v1 Announce Type: new \nAbstract: Multi-objective optimization (MOO) has become increasingly important in modern machine learning appli",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
-    "url": "https://arxiv.org/abs/2612.12142",
-    "description": "arXiv:2612.12142v1 Announce Type: new \nAbstract: We study the problem of aligning and integrating multiple independently sampled high-dimensional data",
-    "date": "2026-12-09",
-    "cat": "学术",
-    "lang": "en"
-  },
-  {
-    "title": "Certifiably Optimal D-Optimal Design via Submodular Branch-and-Bound",
-    "url": "https://arxiv.org/abs/2612.12148",
-    "description": "arXiv:2612.12148v1 Announce Type: new \nAbstract: The D-optimality criterion, i.e., maximizing the log-determinant of Fisher information, is a common o",
-    "date": "2026-12-09",
-    "cat": "学术",
+    "title": "Maps in the Style of Passonneau and Wurman",
+    "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
+    "description": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geogr",
+    "date": "2026-12-06",
+    "cat": "书单",
     "lang": "en"
   }
 ]
