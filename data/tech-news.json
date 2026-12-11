@@ -1,5 +1,13 @@
 [
   {
+    "title": "Spike in faster marathon times",
+    "url": "https://flowingdata.com/2026/12/11/spike-in-faster-marathon-times/",
+    "description": "For The Athletic, Emily Giambalvo and K.K. Rebecca Lai analyzed marathon times over&#8230;Tags: Athletic, marathon, running, speed",
+    "date": "2026-12-11",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "✚ Picking fonts for data",
     "url": "https://flowingdata.com/2026/12/10/process-417-fonts-data/",
     "description": "This week we talk fonts for charts and data, which I feel too often fall to defaults when they could be so much more awesome.Tags: font",
@@ -11,6 +19,14 @@
     "title": "History of renaming places",
     "url": "https://flowingdata.com/2026/12/10/history-of-renaming-places/",
     "description": "The renaming of geographic places is not as rare as you might think,&#8230;Tags: Beautiful Public Data, geography, Jon Keegan, names",
+    "date": "2026-12-10",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "A Simple Model illustrating Patient-Centric Cost-Effectiveness Analysis",
+    "url": "https://www.r-bloggers.com/2026/12/a-simple-model-illustrating-patient-centric-cost-effectiveness-analysis/",
+    "description": "Introduction\nThe following is a typical scenario that plays out in the United States when a physician prescribes an expensive drug for a serious medic",
     "date": "2026-12-10",
     "cat": "技术",
     "lang": "en"
@@ -101,22 +117,6 @@
     "description": "A pneumonia classifier with an AUC of 0.86 sounds useful. Put it where 3 in 100 patients are sick, and four of every five films it flags have no opaci",
     "date": "2026-12-07",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
-    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
-    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
-    "date": "2026-12-06",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Maps in the Style of Passonneau and Wurman",
-    "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
-    "description": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geogr",
-    "date": "2026-12-06",
-    "cat": "书单",
     "lang": "en"
   }
 ]

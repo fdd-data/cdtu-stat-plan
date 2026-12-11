@@ -1,5 +1,21 @@
 [
   {
+    "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+    "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+    "description": "We tested how AI handles clear questions and ambiguous business requests.",
+    "date": "2026-12-11",
+    "cat": "实习",
+    "lang": "en"
+  },
+  {
+    "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+    "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+    "description": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside lar",
+    "date": "2026-12-11",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
     "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
     "description": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, compa",
@@ -61,22 +77,6 @@
     "description": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a",
     "date": "2026-12-07",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "12 Python Libraries You Need to Try by Year End",
-    "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-    "description": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list cove",
-    "date": "2026-12-05",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-    "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-    "description": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models",
-    "date": "2026-12-04",
-    "cat": "竞赛",
     "lang": "en"
   },
   {
