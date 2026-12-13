@@ -1,5 +1,13 @@
 [
   {
+    "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
+    "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
+    "description": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
+    "date": "2026-12-12",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
     "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
     "description": "We tested how AI handles clear questions and ambiguous business requests.",
@@ -67,14 +75,6 @@
     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
     "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
     "description": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors o",
-    "date": "2026-12-07",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
-    "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
-    "description": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a",
     "date": "2026-12-07",
     "cat": "技术",
     "lang": "en"

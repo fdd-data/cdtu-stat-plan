@@ -1,5 +1,21 @@
 [
   {
+    "title": "Bipartite matching by @ellis2013nz",
+    "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
+    "description": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours. She propos",
+    "date": "2026-12-12",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "c14 0.2.0: tidy radiocarbon data in R",
+    "url": "https://www.r-bloggers.com/2026/12/c14-0-2-0-tidy-radiocarbon-data-in-r/",
+    "description": "c14 v0.2.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: c14 0.2.0: tidy radiocarbon data in R",
+    "date": "2026-12-12",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Mapping pollution from high-risk oil wells",
     "url": "https://flowingdata.com/2026/12/11/mapping-pollution-from-high-risk-oil-wells/",
     "description": "Al Shaw for ProPublica and Nick Bowlin for the Frontier estimated and mapped&#8230;Tags: Frontier, oil, Oklahoma, pollution, ProPublica",
@@ -99,22 +115,6 @@
     "title": "Kurzgesagt calls out generated rip-offs",
     "url": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
     "description": "Kurzgesagt has been making informative, illustrated videos for the past decade-plus. The current&#8230;Tags: ethics, Kurzgesagt, plagiarism",
-    "date": "2026-12-07",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Updating posterior sampling code for gratia 0.12.1",
-    "url": "https://www.r-bloggers.com/2026/12/updating-posterior-sampling-code-for-gratia-0-12-1/",
-    "description": "gratia 0.12.1 gives the posterior sampling functions a more consistent set of arguments. This post shows how to update scripts that use the old argume",
-    "date": "2026-12-07",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Some More Urban Atlas-Style Maps",
-    "url": "https://www.r-bloggers.com/2026/12/some-more-urban-atlas-style-maps/",
-    "description": "After working up a method to produce maps in the style of Passonneau and Wurman’s Urban Atlas, naturally I wanted to noodle around with that pipeline ",
     "date": "2026-12-07",
     "cat": "技术",
     "lang": "en"
