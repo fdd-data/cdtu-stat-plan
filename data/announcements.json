@@ -1,5 +1,13 @@
 [
   {
+    "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+    "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+    "description": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality chec",
+    "date": "2026-12-14",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
     "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
     "description": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
@@ -68,14 +76,6 @@
     "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
     "description": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI pr",
     "date": "2026-12-08",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-    "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-    "description": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors o",
-    "date": "2026-12-07",
     "cat": "技术",
     "lang": "en"
   },

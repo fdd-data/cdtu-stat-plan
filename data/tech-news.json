@@ -1,5 +1,21 @@
 [
   {
+    "title": "How to Calculate Expected Threat (xT) in R",
+    "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
+    "description": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to",
+    "date": "2026-12-13",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
+    "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
+    "url": "https://www.r-bloggers.com/2026/12/survival-stacking-turns-right-censored-data-into-a-binary-classification-problem-with-carets3-classifiers-vs-cox/",
+    "description": "Survival stacking (Craig, Zhong &#038; Tibshirani, 2021) turns right-censored data into a binary classification problem. This notebook loops over untu",
+    "date": "2026-12-13",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Bipartite matching by @ellis2013nz",
     "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
     "description": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours. She propos",
@@ -100,22 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/algorithmic-bias-and-fairness/",
     "description": "After an election, our model predicting voter preference performed poorly. My partner and I reviewed the code and found no errors. Only then did she a",
     "date": "2026-12-08",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Can LLMs write poetry?",
-    "url": "https://www.r-bloggers.com/2026/12/can-llms-write-poetry/",
-    "description": "Random things about linguistics\nLike a lot of people in the tech industry right now, I’ve been exploring and learning a lot about LLMs for the past fe",
-    "date": "2026-12-08",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Kurzgesagt calls out generated rip-offs",
-    "url": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
-    "description": "Kurzgesagt has been making informative, illustrated videos for the past decade-plus. The current&#8230;Tags: ethics, Kurzgesagt, plagiarism",
-    "date": "2026-12-07",
     "cat": "技术",
     "lang": "en"
   }
