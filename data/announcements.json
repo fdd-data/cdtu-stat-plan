@@ -1,5 +1,21 @@
 [
   {
+    "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+    "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+    "description": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the fu",
+    "date": "2026-12-15",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+    "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+    "description": "A step-by-step guide to setting up Claude Code GitHub Actions.",
+    "date": "2026-12-14",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
     "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
     "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
     "description": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality chec",
@@ -60,22 +76,6 @@
     "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
     "description": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the firs",
     "date": "2026-12-09",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-    "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-    "description": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and ",
-    "date": "2026-12-08",
-    "cat": "资源",
-    "lang": "en"
-  },
-  {
-    "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-    "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-    "description": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI pr",
-    "date": "2026-12-08",
     "cat": "技术",
     "lang": "en"
   },

@@ -1,5 +1,45 @@
 [
   {
+    "title": "Make a wall of images with Image Wall",
+    "url": "https://flowingdata.com/2026/12/15/make-a-wall-of-images-with-image-wall/",
+    "description": "Image Wall by Nicholas Rougeux is a tool to make a &#8220;wall&#8221; of&#8230;Tags: images, Nicholas Rougeux, portfolio",
+    "date": "2026-12-15",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Paper: ‘Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression’",
+    "url": "https://www.r-bloggers.com/2026/12/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/",
+    "description": "The three apps\nWhy these apps?\nFree to use, adapt and share\nAcknowledgments\nReferences\nI am happy to announce that my paper “Statistics 101, 201, and ",
+    "date": "2026-12-15",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Letting an AI agent earn a college degree",
+    "url": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/",
+    "description": "Riley Walz, who likes to explore the space where real life and fake&#8230;Tags: education, ethics, New York Times, Riley Walz",
+    "date": "2026-12-14",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Bankrupt Character.AI is selling personal data",
+    "url": "https://flowingdata.com/2026/12/14/bankrupt-character-ai-is-selling-personal-data/",
+    "description": "For TechCrunch, Amanda Silberling reports:\nWhile the company eventually restricted access for users&#8230;Tags: chatbot, privacy, Techcrunch",
+    "date": "2026-12-14",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Creating a Christmas advent calendar in Shiny",
+    "url": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
+    "description": "Getting an AI demo working takes an afternoon. Getting it to work for\nhundreds of people, every day, without a surprise bill takes a lot\nlonger, and m",
+    "date": "2026-12-14",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "How to Calculate Expected Threat (xT) in R",
     "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
     "description": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to",
@@ -76,46 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/a-simple-model-illustrating-patient-centric-cost-effectiveness-analysis/",
     "description": "Introduction\nThe following is a typical scenario that plays out in the United States when a physician prescribes an expensive drug for a serious medic",
     "date": "2026-12-10",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Classification in rplatypus and pyplatypus: what is in the box",
-    "url": "https://www.r-bloggers.com/2026/12/classification-in-rplatypus-and-pyplatypus-what-is-in-the-box/",
-    "description": "The last post trained one classifier on 26,684 chest X-rays from the RSNA Pneumonia Detection Challenge: a plain convolutional network of 4.7 million ",
-    "date": "2026-12-10",
-    "cat": "竞赛",
-    "lang": "en"
-  },
-  {
-    "title": "Third Cohort of the rOpenSci Champions Program: Project Summary",
-    "url": "https://www.r-bloggers.com/2026/12/third-cohort-of-the-ropensci-champions-program-project-summary/",
-    "description": "Read it in: Español. Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.\nTo wrap up and celebrate this group’s achievements, ",
-    "date": "2026-12-10",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "First images from NASA’s Roman Space Telescope",
-    "url": "https://flowingdata.com/2026/12/09/first-images-from-nasas-roman-space-telescope/",
-    "description": "NASA released the first images from the Nancy Grace Roman Space Telescope. It&#8230;Tags: NASA, space, telescope",
-    "date": "2026-12-09",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Whale migration patterns mapped",
-    "url": "https://flowingdata.com/2026/12/08/whale-migration-patterns-mapped/",
-    "description": "Protecting Blue Corridors treats ocean habitats as interconnected networks to highlight threatened areas&#8230;Tags: migration, ocean, whale",
-    "date": "2026-12-08",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Algorithmic Bias and Fairness",
-    "url": "https://www.r-bloggers.com/2026/12/algorithmic-bias-and-fairness/",
-    "description": "After an election, our model predicting voter preference performed poorly. My partner and I reviewed the code and found no errors. Only then did she a",
-    "date": "2026-12-08",
     "cat": "技术",
     "lang": "en"
   }
