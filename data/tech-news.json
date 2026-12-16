@@ -8,6 +8,22 @@
     "lang": "en"
   },
   {
+    "title": "Florida time zones; Florida, of course, is special",
+    "url": "https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/",
+    "description": "We have time zones because the Earth rotates 360 degrees every 24 hours (about 15 degrees per hour), while sunlight illuminates only one side of the E",
+    "date": "2026-12-15",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Advent of 2026, Day 15 – T-SQL Math – Numerical Integration",
+    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-15-t-sql-math-numerical-integration/",
+    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
+    "date": "2026-12-15",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
     "title": "Paper: ‘Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression’",
     "url": "https://www.r-bloggers.com/2026/12/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/",
     "description": "The three apps\nWhy these apps?\nFree to use, adapt and share\nAcknowledgments\nReferences\nI am happy to announce that my paper “Statistics 101, 201, and ",
@@ -101,22 +117,6 @@
     "description": "This week we talk fonts for charts and data, which I feel too often fall to defaults when they could be so much more awesome.Tags: font",
     "date": "2026-12-10",
     "cat": "讲座",
-    "lang": "en"
-  },
-  {
-    "title": "History of renaming places",
-    "url": "https://flowingdata.com/2026/12/10/history-of-renaming-places/",
-    "description": "The renaming of geographic places is not as rare as you might think,&#8230;Tags: Beautiful Public Data, geography, Jon Keegan, names",
-    "date": "2026-12-10",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "A Simple Model illustrating Patient-Centric Cost-Effectiveness Analysis",
-    "url": "https://www.r-bloggers.com/2026/12/a-simple-model-illustrating-patient-centric-cost-effectiveness-analysis/",
-    "description": "Introduction\nThe following is a typical scenario that plays out in the United States when a physician prescribes an expensive drug for a serious medic",
-    "date": "2026-12-10",
-    "cat": "技术",
     "lang": "en"
   }
 ]
