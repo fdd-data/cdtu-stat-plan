@@ -1,5 +1,21 @@
 [
   {
+    "title": "Where people keep their money",
+    "url": "https://flowingdata.com/2026/12/16/where-people-keep-their-money/",
+    "description": "Over time, people have put more of their money into investments, especially among the rich over the last decade.Tags: finance, savings, stock market",
+    "date": "2026-12-16",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Football Passing Network Analysis with R",
+    "url": "https://www.r-bloggers.com/2026/12/football-passing-network-analysis-with-r/",
+    "description": "FOOTBALL ANALYTICS · NETWORK SCIENCE · R PROGRAMMING Football Passing Network Analysis with R Discover how to analyze football tactics, player connect",
+    "date": "2026-12-16",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Make a wall of images with Image Wall",
     "url": "https://flowingdata.com/2026/12/15/make-a-wall-of-images-with-image-wall/",
     "description": "Image Wall by Nicholas Rougeux is a tool to make a &#8220;wall&#8221; of&#8230;Tags: images, Nicholas Rougeux, portfolio",
@@ -21,6 +37,14 @@
     "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
     "date": "2026-12-15",
     "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns",
+    "url": "https://www.r-bloggers.com/2026/12/making-the-most-of-your-outreachy-contribution-phase-lessons-from-bugsigdb-interns/",
+    "description": "Introduction\nThe complexity and diversity of microbiome research make it difficult to consolidate and evaluate existing knowledge. BugSigDB is an open",
+    "date": "2026-12-15",
+    "cat": "实习",
     "lang": "en"
   },
   {
@@ -93,30 +117,6 @@
     "description": "Al Shaw for ProPublica and Nick Bowlin for the Frontier estimated and mapped&#8230;Tags: Frontier, oil, Oklahoma, pollution, ProPublica",
     "date": "2026-12-11",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Spike in faster marathon times",
-    "url": "https://flowingdata.com/2026/12/11/spike-in-faster-marathon-times/",
-    "description": "For The Athletic, Emily Giambalvo and K.K. Rebecca Lai analyzed marathon times over&#8230;Tags: Athletic, marathon, running, speed",
-    "date": "2026-12-11",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "inferr 0.3.3: classical hypothesis tests with report-style output",
-    "url": "https://www.r-bloggers.com/2026/12/inferr-0-3-3-classical-hypothesis-tests-with-report-style-output/",
-    "description": "inferr 0.3.3\ninferr (with two r’s) runs the standard hypothesis tests — one-sample, paired and independent t tests, variance and proportion tests, the",
-    "date": "2026-12-11",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "✚ Picking fonts for data",
-    "url": "https://flowingdata.com/2026/12/10/process-417-fonts-data/",
-    "description": "This week we talk fonts for charts and data, which I feel too often fall to defaults when they could be so much more awesome.Tags: font",
-    "date": "2026-12-10",
-    "cat": "讲座",
     "lang": "en"
   }
 ]

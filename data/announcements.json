@@ -1,5 +1,21 @@
 [
   {
+    "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+    "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+    "description": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to bui",
+    "date": "2026-12-16",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+    "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+    "description": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings sho",
+    "date": "2026-12-16",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Beyond None: Using Sentinel Values in Python the Right Way",
     "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
     "description": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
@@ -61,22 +77,6 @@
     "description": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, compa",
     "date": "2026-12-10",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "7 Real-Time AI Models for Natural Voice Conversations",
-    "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
-    "description": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completi",
-    "date": "2026-12-10",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Running a Sandboxed Coding Agent: A Practical Guide",
-    "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-    "description": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
-    "date": "2026-12-09",
-    "cat": "资源",
     "lang": "en"
   },
   {
