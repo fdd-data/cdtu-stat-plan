@@ -1,5 +1,13 @@
 [
   {
+    "title": "Meta planned to buy up bookstores and libraries for training data",
+    "url": "https://flowingdata.com/2026/12/17/meta-planned-to-buy-up-bookstores-and-libraries-for-training-data/",
+    "description": "The machines need more data. For 404 Media, Jason Koebler reports on Meta&#8217;s&#8230;Tags: 404 Media, books, Meta, training",
+    "date": "2026-12-17",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Where people keep their money",
     "url": "https://flowingdata.com/2026/12/16/where-people-keep-their-money/",
     "description": "Over time, people have put more of their money into investments, especially among the rich over the last decade.Tags: finance, savings, stock market",
@@ -109,14 +117,6 @@
     "description": "c14 v0.2.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: c14 0.2.0: tidy radiocarbon data in R",
     "date": "2026-12-12",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Mapping pollution from high-risk oil wells",
-    "url": "https://flowingdata.com/2026/12/11/mapping-pollution-from-high-risk-oil-wells/",
-    "description": "Al Shaw for ProPublica and Nick Bowlin for the Frontier estimated and mapped&#8230;Tags: Frontier, oil, Oklahoma, pollution, ProPublica",
-    "date": "2026-12-11",
-    "cat": "技术",
     "lang": "en"
   }
 ]
