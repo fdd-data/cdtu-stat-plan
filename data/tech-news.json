@@ -1,10 +1,42 @@
 [
   {
+    "title": "Feed the machines or close shop",
+    "url": "https://flowingdata.com/2026/12/17/feed-the-machines-or-close-shop/",
+    "description": "From the outside, buying books in bulk to scan them for training data&#8230;Tags: books, New York Times, training",
+    "date": "2026-12-17",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
+    "title": "✚ Refreshing charts",
+    "url": "https://flowingdata.com/2026/12/17/process-418-refresh/",
+    "description": "This week, we think about starting points and building from previous charts and analysis.Tags: exploration, foundations, generic",
+    "date": "2026-12-17",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Meta planned to buy up bookstores and libraries for training data",
     "url": "https://flowingdata.com/2026/12/17/meta-planned-to-buy-up-bookstores-and-libraries-for-training-data/",
     "description": "The machines need more data. For 404 Media, Jason Koebler reports on Meta&#8217;s&#8230;Tags: 404 Media, books, Meta, training",
     "date": "2026-12-17",
     "cat": "书单",
+    "lang": "en"
+  },
+  {
+    "title": "Football Player Similarity in R: PCA and Clustering",
+    "url": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
+    "description": "FOOTBALL ANALYTICS · MACHINE LEARNING · PLAYER SCOUTING Football Player Similarity Using PCA and Clustering in R Build a data-driven football scouting",
+    "date": "2026-12-17",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "rOpenSci News Digest, December 2026",
+    "url": "https://www.r-bloggers.com/2026/12/ropensci-news-digest-december-2026/",
+    "description": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpe",
+    "date": "2026-12-17",
+    "cat": "技术",
     "lang": "en"
   },
   {
@@ -85,38 +117,6 @@
     "description": "Getting an AI demo working takes an afternoon. Getting it to work for\nhundreds of people, every day, without a surprise bill takes a lot\nlonger, and m",
     "date": "2026-12-14",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "How to Calculate Expected Threat (xT) in R",
-    "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
-    "description": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to",
-    "date": "2026-12-13",
-    "cat": "资源",
-    "lang": "en"
-  },
-  {
-    "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
-    "url": "https://www.r-bloggers.com/2026/12/survival-stacking-turns-right-censored-data-into-a-binary-classification-problem-with-carets3-classifiers-vs-cox/",
-    "description": "Survival stacking (Craig, Zhong &#038; Tibshirani, 2021) turns right-censored data into a binary classification problem. This notebook loops over untu",
-    "date": "2026-12-13",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Bipartite matching by @ellis2013nz",
-    "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
-    "description": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours. She propos",
-    "date": "2026-12-12",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "c14 0.2.0: tidy radiocarbon data in R",
-    "url": "https://www.r-bloggers.com/2026/12/c14-0-2-0-tidy-radiocarbon-data-in-r/",
-    "description": "c14 v0.2.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: c14 0.2.0: tidy radiocarbon data in R",
-    "date": "2026-12-12",
-    "cat": "书单",
     "lang": "en"
   }
 ]

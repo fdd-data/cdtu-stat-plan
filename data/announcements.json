@@ -1,5 +1,13 @@
 [
   {
+    "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+    "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+    "description": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five pr",
+    "date": "2026-12-17",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "This 27B AI Coding Model Is Smaller Than 6GB",
     "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
     "description": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
@@ -69,14 +77,6 @@
     "description": "We tested how AI handles clear questions and ambiguous business requests.",
     "date": "2026-12-11",
     "cat": "实习",
-    "lang": "en"
-  },
-  {
-    "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
-    "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
-    "description": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside lar",
-    "date": "2026-12-11",
-    "cat": "技术",
     "lang": "en"
   },
   {
