@@ -1,5 +1,29 @@
 [
   {
+    "title": "Headed for decreasing population in the U.S.",
+    "url": "https://flowingdata.com/2026/12/18/headed-for-decreasing-population-in-the-u-s/",
+    "description": "The Census Bureau reported a tiny uptick in population this past year. For&#8230;Tags: Bloomberg, decline, population, United States",
+    "date": "2026-12-18",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Epstein web of favors",
+    "url": "https://flowingdata.com/2026/12/18/epstein-web-of-favors/",
+    "description": "Using documents from the Epstein files, the New York Times examined how Jeffrey&#8230;Tags: Jeffrey Epstein, New York Times",
+    "date": "2026-12-18",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "U.S. population barely grew this past year",
+    "url": "https://flowingdata.com/2026/12/18/u-s-population-barely-grew-this-past-year/",
+    "description": "The U.S. Census Bureau released annual population estimates for the period between July&#8230;Tags: Census Bureau, population, United States",
+    "date": "2026-12-18",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
     "title": "Feed the machines or close shop",
     "url": "https://flowingdata.com/2026/12/17/feed-the-machines-or-close-shop/",
     "description": "From the outside, buying books in bulk to scan them for training data&#8230;Tags: books, New York Times, training",
@@ -93,30 +117,6 @@
     "description": "The three apps\nWhy these apps?\nFree to use, adapt and share\nAcknowledgments\nReferences\nI am happy to announce that my paper “Statistics 101, 201, and ",
     "date": "2026-12-15",
     "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Letting an AI agent earn a college degree",
-    "url": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/",
-    "description": "Riley Walz, who likes to explore the space where real life and fake&#8230;Tags: education, ethics, New York Times, Riley Walz",
-    "date": "2026-12-14",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Bankrupt Character.AI is selling personal data",
-    "url": "https://flowingdata.com/2026/12/14/bankrupt-character-ai-is-selling-personal-data/",
-    "description": "For TechCrunch, Amanda Silberling reports:\nWhile the company eventually restricted access for users&#8230;Tags: chatbot, privacy, Techcrunch",
-    "date": "2026-12-14",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Creating a Christmas advent calendar in Shiny",
-    "url": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
-    "description": "Getting an AI demo working takes an afternoon. Getting it to work for\nhundreds of people, every day, without a surprise bill takes a lot\nlonger, and m",
-    "date": "2026-12-14",
-    "cat": "技术",
     "lang": "en"
   }
 ]
