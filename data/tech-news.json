@@ -1,5 +1,13 @@
 [
   {
+    "title": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects",
+    "url": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
+    "description": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects\n\n\nContinue reading: Pricing with sklearn GLMs vs G",
+    "date": "2026-12-19",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Headed for decreasing population in the U.S.",
     "url": "https://flowingdata.com/2026/12/18/headed-for-decreasing-population-in-the-u-s/",
     "description": "The Census Bureau reported a tiny uptick in population this past year. For&#8230;Tags: Bloomberg, decline, population, United States",
@@ -109,14 +117,6 @@
     "description": "Introduction\nThe complexity and diversity of microbiome research make it difficult to consolidate and evaluate existing knowledge. BugSigDB is an open",
     "date": "2026-12-15",
     "cat": "实习",
-    "lang": "en"
-  },
-  {
-    "title": "Paper: ‘Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression’",
-    "url": "https://www.r-bloggers.com/2026/12/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/",
-    "description": "The three apps\nWhy these apps?\nFree to use, adapt and share\nAcknowledgments\nReferences\nI am happy to announce that my paper “Statistics 101, 201, and ",
-    "date": "2026-12-15",
-    "cat": "考研",
     "lang": "en"
   }
 ]
