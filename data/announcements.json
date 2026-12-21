@@ -1,5 +1,21 @@
 [
   {
+    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+    "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+    "description": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why w",
+    "date": "2026-12-21",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+    "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+    "description": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+    "date": "2026-12-21",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
     "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
     "description": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websit",
@@ -61,22 +77,6 @@
     "description": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
     "date": "2026-12-15",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
-    "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
-    "description": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the fu",
-    "date": "2026-12-15",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-    "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
-    "description": "A step-by-step guide to setting up Claude Code GitHub Actions.",
-    "date": "2026-12-14",
-    "cat": "资源",
     "lang": "en"
   },
   {

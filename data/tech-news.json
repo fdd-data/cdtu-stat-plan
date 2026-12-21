@@ -1,5 +1,13 @@
 [
   {
+    "title": "ADHD simulator demonstrates what it feels like",
+    "url": "https://flowingdata.com/2026/12/21/adhd-simulator-demonstrates-what-it-feels-like/",
+    "description": "The Straits Times gives the simple task of making a cup of coffee&#8230;Tags: ADHD, Straits Times",
+    "date": "2026-12-21",
+    "cat": "竞赛",
+    "lang": "en"
+  },
+  {
     "title": "Football Player Scouting Model in R: Complete Guide",
     "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
     "description": "FOOTBALL ANALYTICS · STATISTICAL SCOUTING · R From match events to a defensible recruitment shortlist Build a role-specific football recruitment model",
@@ -107,14 +115,6 @@
     "title": "Florida time zones; Florida, of course, is special",
     "url": "https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/",
     "description": "We have time zones because the Earth rotates 360 degrees every 24 hours (about 15 degrees per hour), while sunlight illuminates only one side of the E",
-    "date": "2026-12-15",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Advent of 2026, Day 15 – T-SQL Math – Numerical Integration",
-    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-15-t-sql-math-numerical-integration/",
-    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
     "date": "2026-12-15",
     "cat": "考研",
     "lang": "en"
