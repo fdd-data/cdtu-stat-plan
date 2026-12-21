@@ -1,5 +1,13 @@
 [
   {
+    "title": "Football Player Scouting Model in R: Complete Guide",
+    "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
+    "description": "FOOTBALL ANALYTICS · STATISTICAL SCOUTING · R From match events to a defensible recruitment shortlist Build a role-specific football recruitment model",
+    "date": "2026-12-20",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
     "title": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects",
     "url": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
     "description": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects\n\n\nContinue reading: Pricing with sklearn GLMs vs G",
@@ -109,14 +117,6 @@
     "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
     "date": "2026-12-15",
     "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns",
-    "url": "https://www.r-bloggers.com/2026/12/making-the-most-of-your-outreachy-contribution-phase-lessons-from-bugsigdb-interns/",
-    "description": "Introduction\nThe complexity and diversity of microbiome research make it difficult to consolidate and evaluate existing knowledge. BugSigDB is an open",
-    "date": "2026-12-15",
-    "cat": "实习",
     "lang": "en"
   }
 ]
