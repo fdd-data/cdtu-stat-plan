@@ -1,5 +1,13 @@
 [
   {
+    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+    "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+    "description": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and ",
+    "date": "2026-12-22",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
     "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
     "description": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why w",
@@ -69,14 +77,6 @@
     "description": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings sho",
     "date": "2026-12-16",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-    "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-    "description": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
-    "date": "2026-12-15",
-    "cat": "技术",
     "lang": "en"
   },
   {

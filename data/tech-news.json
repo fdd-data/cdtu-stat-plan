@@ -16,6 +16,14 @@
     "lang": "en"
   },
   {
+    "title": "Statistical tools for detecting AI by @ellis2013nz",
+    "url": "https://www.r-bloggers.com/2026/12/statistical-tools-for-detecting-ai-by-ellis2013nz/",
+    "description": "Background—statistical classifiers detecting AI-written text\nOK, so the argument on BlueSky about whether classifier tools—Pangram in particular—can i",
+    "date": "2026-12-21",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "stratigraphr 0.5.0: archaeological stratigraphy in R",
     "url": "https://www.r-bloggers.com/2026/12/stratigraphr-0-5-0-archaeological-stratigraphy-in-r/",
     "description": "stratigraphr v0.5.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: stratigraphr 0.5.0: archaeological stratigraphy in R",
@@ -107,14 +115,6 @@
     "title": "Where people keep their money",
     "url": "https://flowingdata.com/2026/12/16/where-people-keep-their-money/",
     "description": "Over time, people have put more of their money into investments, especially among the rich over the last decade.Tags: finance, savings, stock market",
-    "date": "2026-12-16",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Football Passing Network Analysis with R",
-    "url": "https://www.r-bloggers.com/2026/12/football-passing-network-analysis-with-r/",
-    "description": "FOOTBALL ANALYTICS · NETWORK SCIENCE · R PROGRAMMING Football Passing Network Analysis with R Discover how to analyze football tactics, player connect",
     "date": "2026-12-16",
     "cat": "技术",
     "lang": "en"
