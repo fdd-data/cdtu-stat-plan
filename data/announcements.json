@@ -1,5 +1,29 @@
 [
   {
+    "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+    "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+    "description": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automat",
+    "date": "2026-12-22",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+    "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+    "description": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+    "date": "2026-12-22",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+    "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+    "description": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and qu",
+    "date": "2026-12-22",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
     "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
     "description": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and ",
@@ -53,30 +77,6 @@
     "description": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five pr",
     "date": "2026-12-17",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-    "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-    "description": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
-    "date": "2026-12-17",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
-    "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
-    "description": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to bui",
-    "date": "2026-12-16",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
-    "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
-    "description": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings sho",
-    "date": "2026-12-16",
-    "cat": "书单",
     "lang": "en"
   },
   {
