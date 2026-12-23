@@ -1,5 +1,13 @@
 [
   {
+    "title": "Causal Inference and Cognitive Biases",
+    "url": "https://www.r-bloggers.com/2026/12/causal-inference-and-cognitive-biases/",
+    "description": "I've been increasingly interested in causal inference and cognitive biases lately. It's fascinating how rarely we question why we're doing what we're ",
+    "date": "2026-12-23",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Income parade",
     "url": "https://flowingdata.com/2026/12/22/income-parade/",
     "description": "For NYT Opinion, Gus Wezerek illustrated income inequality with a parade of people.&#8230;Tags: Gus Wezerek, income, Jan Pen, New York Times, parade, ",
@@ -109,14 +117,6 @@
     "description": "The machines need more data. For 404 Media, Jason Koebler reports on Meta&#8217;s&#8230;Tags: 404 Media, books, Meta, training",
     "date": "2026-12-17",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Football Player Similarity in R: PCA and Clustering",
-    "url": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
-    "description": "FOOTBALL ANALYTICS · MACHINE LEARNING · PLAYER SCOUTING Football Player Similarity Using PCA and Clustering in R Build a data-driven football scouting",
-    "date": "2026-12-17",
-    "cat": "技术",
     "lang": "en"
   }
 ]
