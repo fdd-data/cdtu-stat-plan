@@ -1,5 +1,21 @@
 [
   {
+    "title": "Sensitive information stored in ChatGPT memory",
+    "url": "https://flowingdata.com/2026/12/23/sensitive-information-stored-in-chatgpt-memory/",
+    "description": "Bloomberg reports on how OpenAI stores information about you and the sensitive data&#8230;Tags: Bloomberg, ChatGPT, memory, privacy",
+    "date": "2026-12-23",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
+    "url": "https://www.r-bloggers.com/2026/12/can-llms-and-digital-twins-replace-market-research-evidence-from-the-b4p-bench/",
+    "description": "Synthetic respondents and “digital twins” are currently one of the loudest promises in market research: skip recruitment, skip fieldwork, and ask an L",
+    "date": "2026-12-23",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Causal Inference and Cognitive Biases",
     "url": "https://www.r-bloggers.com/2026/12/causal-inference-and-cognitive-biases/",
     "description": "I've been increasingly interested in causal inference and cognitive biases lately. It's fascinating how rarely we question why we're doing what we're ",
@@ -99,22 +115,6 @@
     "title": "Feed the machines or close shop",
     "url": "https://flowingdata.com/2026/12/17/feed-the-machines-or-close-shop/",
     "description": "From the outside, buying books in bulk to scan them for training data&#8230;Tags: books, New York Times, training",
-    "date": "2026-12-17",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "✚ Refreshing charts",
-    "url": "https://flowingdata.com/2026/12/17/process-418-refresh/",
-    "description": "This week, we think about starting points and building from previous charts and analysis.Tags: exploration, foundations, generic",
-    "date": "2026-12-17",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Meta planned to buy up bookstores and libraries for training data",
-    "url": "https://flowingdata.com/2026/12/17/meta-planned-to-buy-up-bookstores-and-libraries-for-training-data/",
-    "description": "The machines need more data. For 404 Media, Jason Koebler reports on Meta&#8217;s&#8230;Tags: 404 Media, books, Meta, training",
     "date": "2026-12-17",
     "cat": "书单",
     "lang": "en"

@@ -1,5 +1,13 @@
 [
   {
+    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+    "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "description": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and a",
+    "date": "2026-12-23",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Top 6 Python Libraries for Structured LLM Outputs",
     "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
     "description": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
@@ -67,14 +75,6 @@
     "title": "The Data Scientist Who Never Built a Model",
     "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
     "description": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-    "date": "2026-12-18",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-    "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-    "description": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of th",
     "date": "2026-12-18",
     "cat": "技术",
     "lang": "en"
