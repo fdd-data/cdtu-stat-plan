@@ -1,10 +1,50 @@
 [
   {
+    "title": "High prices for the Christmas roast",
+    "url": "https://flowingdata.com/2026/12/24/high-prices-for-the-christmas-roast/",
+    "description": "For the Washington Post, Klara Auerbach and Federica Cocco show the rising cost&#8230;Tags: cost, meat, Washington Post",
+    "date": "2026-12-24",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Map of Flock cameras near you",
+    "url": "https://flowingdata.com/2026/12/24/map-of-flock-cameras-near-you/",
+    "description": "Flock surveillance cameras are installed across the United States, but there is little&#8230;Tags: Flock, privacy, Washington Post",
+    "date": "2026-12-24",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "The isotib Package",
+    "url": "https://www.r-bloggers.com/2026/12/the-isotib-package/",
+    "description": "Everyday data analysis comes down to taking a rectangular table, splitting it into groups, doing something to each group, and putting the results back",
+    "date": "2026-12-24",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "La escisión en «dos IA»: lo que revela realmente la crisis en torno a Claude Opus 5.6",
+    "url": "https://www.r-bloggers.com/2026/12/la-escision-en-dos-ia-lo-que-revela-realmente-la-crisis-en-torno-a-claude-opus-5-6/",
+    "description": "Claude Opus 5.6 revela la escisión mundial en dos IA: uso masivo a bajo costo y modelos reservados. ROI, soberanía y postura estratégica.\nContinue rea",
+    "date": "2026-12-24",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Advent of 2026, Day 24 – T-SQL Math – K-means Clustering",
     "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-24-t-sql-math-k-means-clustering/",
     "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
     "date": "2026-12-24",
     "cat": "考研",
+    "lang": "en"
+  },
+  {
+    "title": "Maximum likelihood for any Machine Learning model, with hyperparameters as the parameters: a suggestion for a generalization of GLMs",
+    "url": "https://www.r-bloggers.com/2026/12/maximum-likelihood-for-any-machine-learning-model-with-hyperparameters-as-the-parameters-a-suggestion-for-a-generalization-of-glms/",
+    "description": "Take the likelihoods of glmnet, replace the linear predictor by the predictions of any model, and evaluate them on held-out data. The hyperparameters ",
+    "date": "2026-12-24",
+    "cat": "技术",
     "lang": "en"
   },
   {
@@ -77,46 +117,6 @@
     "description": "stratigraphr v0.5.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: stratigraphr 0.5.0: archaeological stratigraphy in R",
     "date": "2026-12-21",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Football Player Scouting Model in R: Complete Guide",
-    "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
-    "description": "FOOTBALL ANALYTICS · STATISTICAL SCOUTING · R From match events to a defensible recruitment shortlist Build a role-specific football recruitment model",
-    "date": "2026-12-20",
-    "cat": "资源",
-    "lang": "en"
-  },
-  {
-    "title": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects",
-    "url": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
-    "description": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects\n\n\nContinue reading: Pricing with sklearn GLMs vs G",
-    "date": "2026-12-19",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Headed for decreasing population in the U.S.",
-    "url": "https://flowingdata.com/2026/12/18/headed-for-decreasing-population-in-the-u-s/",
-    "description": "The Census Bureau reported a tiny uptick in population this past year. For&#8230;Tags: Bloomberg, decline, population, United States",
-    "date": "2026-12-18",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Epstein web of favors",
-    "url": "https://flowingdata.com/2026/12/18/epstein-web-of-favors/",
-    "description": "Using documents from the Epstein files, the New York Times examined how Jeffrey&#8230;Tags: Jeffrey Epstein, New York Times",
-    "date": "2026-12-18",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "U.S. population barely grew this past year",
-    "url": "https://flowingdata.com/2026/12/18/u-s-population-barely-grew-this-past-year/",
-    "description": "The U.S. Census Bureau released annual population estimates for the period between July&#8230;Tags: Census Bureau, population, United States",
-    "date": "2026-12-18",
-    "cat": "考研",
     "lang": "en"
   }
 ]
