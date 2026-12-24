@@ -1,5 +1,13 @@
 [
   {
+    "title": "Advent of 2026, Day 24 – T-SQL Math – K-means Clustering",
+    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-24-t-sql-math-k-means-clustering/",
+    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
+    "date": "2026-12-24",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
     "title": "Sensitive information stored in ChatGPT memory",
     "url": "https://flowingdata.com/2026/12/23/sensitive-information-stored-in-chatgpt-memory/",
     "description": "Bloomberg reports on how OpenAI stores information about you and the sensitive data&#8230;Tags: Bloomberg, ChatGPT, memory, privacy",
@@ -109,14 +117,6 @@
     "description": "The U.S. Census Bureau released annual population estimates for the period between July&#8230;Tags: Census Bureau, population, United States",
     "date": "2026-12-18",
     "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Feed the machines or close shop",
-    "url": "https://flowingdata.com/2026/12/17/feed-the-machines-or-close-shop/",
-    "description": "From the outside, buying books in bulk to scan them for training data&#8230;Tags: books, New York Times, training",
-    "date": "2026-12-17",
-    "cat": "书单",
     "lang": "en"
   }
 ]

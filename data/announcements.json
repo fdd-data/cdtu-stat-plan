@@ -1,5 +1,13 @@
 [
   {
+    "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+    "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+    "description": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here",
+    "date": "2026-12-24",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
     "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
     "description": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and a",
@@ -68,14 +76,6 @@
     "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
     "description": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websit",
     "date": "2026-12-19",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "The Data Scientist Who Never Built a Model",
-    "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-    "description": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-    "date": "2026-12-18",
     "cat": "技术",
     "lang": "en"
   },
