@@ -1,5 +1,13 @@
 [
   {
+    "title": "Can Topological Data Analysis improve Bitcoin price predictions through feature engineering alone?",
+    "url": "https://www.r-bloggers.com/2026/12/can-topological-data-analysis-improve-bitcoin-price-predictions-through-feature-engineering-alone/",
+    "description": "Inspired by recent research on persistent homology in cryptocurrency volatility forecasting, this case study investigates whether the geometric and to",
+    "date": "2026-12-25",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math",
     "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/",
     "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
@@ -109,14 +117,6 @@
     "description": "The Straits Times gives the simple task of making a cup of coffee&#8230;Tags: ADHD, Straits Times",
     "date": "2026-12-21",
     "cat": "竞赛",
-    "lang": "en"
-  },
-  {
-    "title": "Football League Simulation in R: Poisson & Monte Carlo",
-    "url": "https://www.r-bloggers.com/2026/12/football-league-simulation-in-r-poisson-monte-carlo/",
-    "description": "FOOTBALL ANALYTICS · MONTE CARLO · R PROGRAMMING How to Simulate an Entire Football League Season in R From estimated team strengths to 10,000 simulat",
-    "date": "2026-12-21",
-    "cat": "技术",
     "lang": "en"
   }
 ]
