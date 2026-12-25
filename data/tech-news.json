@@ -32,6 +32,14 @@
     "lang": "en"
   },
   {
+    "title": "La scission en « deux IA » : ce que révèle vraiment la crise autour de Claude Opus 5.6",
+    "url": "https://www.r-bloggers.com/2026/12/la-scission-en-deux-ia-ce-que-revele-vraiment-la-crise-autour-de-claude-opus-5-6/",
+    "description": "Claude Opus 5.6 révèle la scission mondiale en deux IA : usage courant à bas coût et modèles réservés. ROI, souveraineté et posture stratégique.\nConti",
+    "date": "2026-12-24",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Advent of 2026, Day 24 – T-SQL Math – K-means Clustering",
     "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-24-t-sql-math-k-means-clustering/",
     "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
@@ -109,14 +117,6 @@
     "description": "Background—statistical classifiers detecting AI-written text\nOK, so the argument on BlueSky about whether classifier tools—Pangram in particular—can i",
     "date": "2026-12-21",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "stratigraphr 0.5.0: archaeological stratigraphy in R",
-    "url": "https://www.r-bloggers.com/2026/12/stratigraphr-0-5-0-archaeological-stratigraphy-in-r/",
-    "description": "stratigraphr v0.5.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: stratigraphr 0.5.0: archaeological stratigraphy in R",
-    "date": "2026-12-21",
-    "cat": "书单",
     "lang": "en"
   }
 ]
