@@ -1,5 +1,13 @@
 [
   {
+    "title": "12 New Python Libraries You Need to Try in 2027",
+    "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+    "description": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+    "date": "2026-12-26",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
     "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
     "description": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here",
@@ -68,14 +76,6 @@
     "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
     "description": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
     "date": "2026-12-21",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-    "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-    "description": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websit",
-    "date": "2026-12-19",
     "cat": "技术",
     "lang": "en"
   },
