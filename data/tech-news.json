@@ -1,5 +1,21 @@
 [
   {
+    "title": "How common is my dog Yofi’s name?",
+    "url": "https://www.r-bloggers.com/2026/12/how-common-is-my-dog-yofis-name/",
+    "description": "Yofi\n     \n  Social Security provides a distribution of human US baby names by year at https://www.ssa.gov/oact/babynames/limits.html .\nOut of approxi",
+    "date": "2026-12-27",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Predict Football Player Market Values with R",
+    "url": "https://www.r-bloggers.com/2026/12/predict-football-player-market-values-with-r/",
+    "description": "FOOTBALL ANALYTICS · PLAYER VALUATION · MACHINE LEARNING Football Transfer Market Value Prediction with R Forecast future football player market value",
+    "date": "2026-12-27",
+    "cat": "考研",
+    "lang": "en"
+  },
+  {
     "title": "Checking a Local AI Model’s Schedule with R and lpSolve",
     "url": "https://www.r-bloggers.com/2026/12/checking-a-local-ai-models-schedule-with-r-and-lpsolve/",
     "description": "In my last post I timed three local models from R. This time I wanted to know something different. Can a local model solve a small scheduling problem,",
@@ -100,22 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/can-llms-and-digital-twins-replace-market-research-evidence-from-the-b4p-bench/",
     "description": "Synthetic respondents and “digital twins” are currently one of the loudest promises in market research: skip recruitment, skip fieldwork, and ask an L",
     "date": "2026-12-23",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Causal Inference and Cognitive Biases",
-    "url": "https://www.r-bloggers.com/2026/12/causal-inference-and-cognitive-biases/",
-    "description": "I've been increasingly interested in causal inference and cognitive biases lately. It's fascinating how rarely we question why we're doing what we're ",
-    "date": "2026-12-23",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Income parade",
-    "url": "https://flowingdata.com/2026/12/22/income-parade/",
-    "description": "For NYT Opinion, Gus Wezerek illustrated income inequality with a parade of people.&#8230;Tags: Gus Wezerek, income, Jan Pen, New York Times, parade, ",
-    "date": "2026-12-22",
     "cat": "技术",
     "lang": "en"
   }
