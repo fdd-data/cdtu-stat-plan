@@ -1,5 +1,29 @@
 [
   {
+    "title": "Reuters sticker collection, 2026",
+    "url": "https://flowingdata.com/2026/12/30/reuters-sticker-collection-2026/",
+    "description": "Reuters Graphics used a sticker collection metaphor to wrap up their 2026, so&#8230;Tags: annual, portfolio, Reuters",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "New York Times visual stories and graphics, 2026",
+    "url": "https://flowingdata.com/2026/12/30/new-york-times-visual-stories-and-graphics-2026/",
+    "description": "The New York Times, ever prolific, published their works for 2026. There are&#8230;Tags: annual, New York Times, portfolio",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Bloomberg graphics in 2026",
+    "url": "https://flowingdata.com/2026/12/30/bloomberg-graphics-in-2026/",
+    "description": "Graphics desks are wrapping up the year with a recap of their works.&#8230;Tags: annual, Bloomberg, portfolio",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Hotel of Babel, a generative riff on the Borges short story",
     "url": "https://flowingdata.com/2026/12/29/hotel-of-babel-a-generative-riff-on-the-borges-short-story/",
     "description": "Jorge Luis Borges imagined a library that contained every possible 410-page book in&#8230;Tags: books, generative, hotel, Jorge Luis Borges, Kenta Osb",
@@ -93,30 +117,6 @@
     "description": "For the Washington Post, Klara Auerbach and Federica Cocco show the rising cost&#8230;Tags: cost, meat, Washington Post",
     "date": "2026-12-24",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Map of Flock cameras near you",
-    "url": "https://flowingdata.com/2026/12/24/map-of-flock-cameras-near-you/",
-    "description": "Flock surveillance cameras are installed across the United States, but there is little&#8230;Tags: Flock, privacy, Washington Post",
-    "date": "2026-12-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "The isotib Package",
-    "url": "https://www.r-bloggers.com/2026/12/the-isotib-package/",
-    "description": "Everyday data analysis comes down to taking a rectangular table, splitting it into groups, doing something to each group, and putting the results back",
-    "date": "2026-12-24",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "La escisión en «dos IA»: lo que revela realmente la crisis en torno a Claude Opus 5.6",
-    "url": "https://www.r-bloggers.com/2026/12/la-escision-en-dos-ia-lo-que-revela-realmente-la-crisis-en-torno-a-claude-opus-5-6/",
-    "description": "Claude Opus 5.6 revela la escisión mundial en dos IA: uso masivo a bajo costo y modelos reservados. ROI, soberanía y postura estratégica.\nContinue rea",
-    "date": "2026-12-24",
-    "cat": "书单",
     "lang": "en"
   }
 ]

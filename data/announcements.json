@@ -1,5 +1,21 @@
 [
   {
+    "title": "The 2027 Tech Stack for Vibe Coding",
+    "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+    "description": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer a",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+    "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+    "description": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science w",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
     "url": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
     "description": "Explore the most popular GitHub repositories of 2026, featuring open-source AI agents, agent skills, coding tools, context optimization, workflow auto",
@@ -61,22 +77,6 @@
     "description": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
     "date": "2026-12-22",
     "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-    "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-    "description": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and qu",
-    "date": "2026-12-22",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-    "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
-    "description": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and ",
-    "date": "2026-12-22",
-    "cat": "资源",
     "lang": "en"
   },
   {
