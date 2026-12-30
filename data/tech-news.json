@@ -1,8 +1,24 @@
 [
   {
+    "title": "Hotel of Babel, a generative riff on the Borges short story",
+    "url": "https://flowingdata.com/2026/12/29/hotel-of-babel-a-generative-riff-on-the-borges-short-story/",
+    "description": "Jorge Luis Borges imagined a library that contained every possible 410-page book in&#8230;Tags: books, generative, hotel, Jorge Luis Borges, Kenta Osb",
+    "date": "2026-12-29",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Workers priced out by retirees",
     "url": "https://flowingdata.com/2026/12/29/workers-priced-out-by-retirees/",
     "description": "For The Wall Street Journal, Arian Campo-Flores reports on Naples, Florida, where retirees&#8230;Tags: cost, housing, retirement, Wall Street Journal,",
+    "date": "2026-12-29",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "A data science benchmark for local AI models, scored in R",
+    "url": "https://www.r-bloggers.com/2026/12/a-data-science-benchmark-for-local-ai-models-scored-in-r/",
+    "description": "In my first post on local AI models I timed three models from R. In the next one I checked whether a local model could solve a small scheduling proble",
     "date": "2026-12-29",
     "cat": "技术",
     "lang": "en"
@@ -101,22 +117,6 @@
     "description": "Claude Opus 5.6 revela la escisión mundial en dos IA: uso masivo a bajo costo y modelos reservados. ROI, soberanía y postura estratégica.\nContinue rea",
     "date": "2026-12-24",
     "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "La scission en « deux IA » : ce que révèle vraiment la crise autour de Claude Opus 5.6",
-    "url": "https://www.r-bloggers.com/2026/12/la-scission-en-deux-ia-ce-que-revele-vraiment-la-crise-autour-de-claude-opus-5-6/",
-    "description": "Claude Opus 5.6 révèle la scission mondiale en deux IA : usage courant à bas coût et modèles réservés. ROI, souveraineté et posture stratégique.\nConti",
-    "date": "2026-12-24",
-    "cat": "书单",
-    "lang": "en"
-  },
-  {
-    "title": "Advent of 2026, Day 24 – T-SQL Math – K-means Clustering",
-    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-24-t-sql-math-k-means-clustering/",
-    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
-    "date": "2026-12-24",
-    "cat": "考研",
     "lang": "en"
   }
 ]
