@@ -24,6 +24,22 @@
     "lang": "en"
   },
   {
+    "title": "The Plain Person’s PDF (and ePub)",
+    "url": "https://www.r-bloggers.com/2026/12/the-plain-persons-pdf-and-epub/",
+    "description": "December somewhat unexpectedly got taken over by writing up a fully-revised and much-expanded The Plain Person’s Guide to Plain-Text Social Science. A",
+    "date": "2026-12-30",
+    "cat": "资源",
+    "lang": "en"
+  },
+  {
+    "title": "November 2026 Top 40 New CRAN Packages",
+    "url": "https://www.r-bloggers.com/2026/12/november-2026-top-40-new-cran-packages/",
+    "description": "Agriculture\ncumba v0.1.0: Implements a carbon use model for yield and Brix assessment in processing tomatoes. A daily time-step crop model simulates t",
+    "date": "2026-12-30",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "Hotel of Babel, a generative riff on the Borges short story",
     "url": "https://flowingdata.com/2026/12/29/hotel-of-babel-a-generative-riff-on-the-borges-short-story/",
     "description": "Jorge Luis Borges imagined a library that contained every possible 410-page book in&#8230;Tags: books, generative, hotel, Jorge Luis Borges, Kenta Osb",
@@ -100,22 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/can-topological-data-analysis-improve-bitcoin-price-predictions-through-feature-engineering-alone/",
     "description": "Inspired by recent research on persistent homology in cryptocurrency volatility forecasting, this case study investigates whether the geometric and to",
     "date": "2026-12-25",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math",
-    "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/",
-    "description": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec ",
-    "date": "2026-12-25",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "High prices for the Christmas roast",
-    "url": "https://flowingdata.com/2026/12/24/high-prices-for-the-christmas-roast/",
-    "description": "For the Washington Post, Klara Auerbach and Federica Cocco show the rising cost&#8230;Tags: cost, meat, Washington Post",
-    "date": "2026-12-24",
     "cat": "技术",
     "lang": "en"
   }
