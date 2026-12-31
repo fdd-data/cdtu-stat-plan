@@ -1,5 +1,13 @@
 [
   {
+    "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+    "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+    "description": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
+    "date": "2026-12-31",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "The 2027 Tech Stack for Vibe Coding",
     "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
     "description": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer a",
@@ -67,14 +75,6 @@
     "title": "AI for Business Automation: Build and Run a Company With AI Agents",
     "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
     "description": "AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send i",
-    "date": "2026-12-22",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-    "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-    "description": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
     "date": "2026-12-22",
     "cat": "技术",
     "lang": "en"

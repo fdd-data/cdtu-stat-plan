@@ -1,5 +1,37 @@
 [
   {
+    "title": "✚ FlowingData, 2026.",
+    "url": "https://flowingdata.com/2026/12/31/process-420-flowingdata-2026/",
+    "description": "In the final FlowingData newsletter for the year, we look back at our rapidly changing processes and what's on the slate for next year.Tags: annual re",
+    "date": "2026-12-31",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Cryptocurrency funnel for millions to president and sons",
+    "url": "https://flowingdata.com/2026/12/31/cryptocurrency-funnel-for-millions-to-president-and-sons/",
+    "description": "ProPublica analyzed transactions associated with the Trump crypto firms.\nThe analysis shows $366&#8230;Tags: cryptocurrency, ProPublica",
+    "date": "2026-12-31",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "Cars and Income in New York City",
+    "url": "https://www.r-bloggers.com/2026/12/cars-and-income-in-new-york-city/",
+    "description": "Yesterday Jamelle Bouie described an argument on TikTok about who owns cars in New York. The claim on TikTok, apparently, was that “real New Yorkers” ",
+    "date": "2026-12-31",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
+    "title": "A lunatic algorithm: on the consequences of unpredictable algorithms",
+    "url": "https://www.r-bloggers.com/2026/12/a-lunatic-algorithm-on-the-consequences-of-unpredictable-algorithms/",
+    "description": "A short exploration of the implications of unpredictable algorithms in our digital lives\n\n\nContinue reading: A lunatic algorithm: on the consequences ",
+    "date": "2026-12-31",
+    "cat": "书单",
+    "lang": "en"
+  },
+  {
     "title": "Reuters sticker collection, 2026",
     "url": "https://flowingdata.com/2026/12/30/reuters-sticker-collection-2026/",
     "description": "Reuters Graphics used a sticker collection metaphor to wrap up their 2026, so&#8230;Tags: annual, portfolio, Reuters",
@@ -84,38 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/how-common-is-my-dog-yofis-name/",
     "description": "Yofi\n     \n  Social Security provides a distribution of human US baby names by year at https://www.ssa.gov/oact/babynames/limits.html .\nOut of approxi",
     "date": "2026-12-27",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Predict Football Player Market Values with R",
-    "url": "https://www.r-bloggers.com/2026/12/predict-football-player-market-values-with-r/",
-    "description": "FOOTBALL ANALYTICS · PLAYER VALUATION · MACHINE LEARNING Football Transfer Market Value Prediction with R Forecast future football player market value",
-    "date": "2026-12-27",
-    "cat": "考研",
-    "lang": "en"
-  },
-  {
-    "title": "Checking a Local AI Model’s Schedule with R and lpSolve",
-    "url": "https://www.r-bloggers.com/2026/12/checking-a-local-ai-models-schedule-with-r-and-lpsolve/",
-    "description": "In my last post I timed three local models from R. This time I wanted to know something different. Can a local model solve a small scheduling problem,",
-    "date": "2026-12-26",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Maximum likelihood for any Machine Learning model, with hyperparameters as the parameters: a suggestion for a generalization of GLMs, Pt.2",
-    "url": "https://www.r-bloggers.com/2026/12/maximum-likelihood-for-any-machine-learning-model-with-hyperparameters-as-the-parameters-a-suggestion-for-a-generalization-of-glms-pt-2/",
-    "description": "Take the likelihoods of glmnet, replace the linear predictor by the predictions of any model, and evaluate them on held-out data. The hyperparameters ",
-    "date": "2026-12-26",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "Can Topological Data Analysis improve Bitcoin price predictions through feature engineering alone?",
-    "url": "https://www.r-bloggers.com/2026/12/can-topological-data-analysis-improve-bitcoin-price-predictions-through-feature-engineering-alone/",
-    "description": "Inspired by recent research on persistent homology in cryptocurrency volatility forecasting, this case study investigates whether the geometric and to",
-    "date": "2026-12-25",
     "cat": "技术",
     "lang": "en"
   }
