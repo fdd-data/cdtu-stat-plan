@@ -24,6 +24,14 @@
     "lang": "en"
   },
   {
+    "title": "Agentic Commerce: Narrower Choice Distributions, Higher Complexity, and Virtual Pre-Testing",
+    "url": "https://www.r-bloggers.com/2026/12/agentic-commerce-narrower-choice-distributions-higher-complexity-and-virtual-pre-testing/",
+    "description": "Shopping is starting to shift from humans browsing product grids to AI agents—such as Meta’s Muse, ChatGPT Shopping, and Amazon Rufus—researching, com",
+    "date": "2026-12-31",
+    "cat": "技术",
+    "lang": "en"
+  },
+  {
     "title": "A lunatic algorithm: on the consequences of unpredictable algorithms",
     "url": "https://www.r-bloggers.com/2026/12/a-lunatic-algorithm-on-the-consequences-of-unpredictable-algorithms/",
     "description": "A short exploration of the implications of unpredictable algorithms in our digital lives\n\n\nContinue reading: A lunatic algorithm: on the consequences ",
@@ -108,14 +116,6 @@
     "url": "https://www.r-bloggers.com/2026/12/how-petar-musas-2026-season-ranks-among-fc-dallas-forwards/",
     "description": "I am an FC Dallas fan, and Petar Musa had quite a 2026. So I wanted to know how good his season really was compared with the forwards who came before ",
     "date": "2026-12-28",
-    "cat": "技术",
-    "lang": "en"
-  },
-  {
-    "title": "How common is my dog Yofi’s name?",
-    "url": "https://www.r-bloggers.com/2026/12/how-common-is-my-dog-yofis-name/",
-    "description": "Yofi\n     \n  Social Security provides a distribution of human US baby names by year at https://www.ssa.gov/oact/babynames/limits.html .\nOut of approxi",
-    "date": "2026-12-27",
     "cat": "技术",
     "lang": "en"
   }
